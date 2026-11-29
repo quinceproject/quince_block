@@ -148,15 +148,27 @@ final class CatalogTokens
         }
 
         if (($p['category'] ?? '') !== '') {
-            $category = new Category((int) $p['category']);
+            // Kilka działów po przecinku („5,7”): produkt z któregokolwiek
+            // z nich, każdy razem z poddziałami. Produkt przypisany do dwóch
+            // działów liczy się raz (COUNT DISTINCT niżej).
+            $zakresy = [];
 
-            if (!$category->id) {
+            foreach (self::categoryIds($p['category']) as $idCategory) {
+                $category = new Category($idCategory);
+
+                if ($category->id) {
+                    $zakresy[] = '(c.`nleft` >= ' . (int) $category->nleft
+                        . ' AND c.`nright` <= ' . (int) $category->nright . ')';
+                }
+            }
+
+            if ($zakresy === []) {
                 return 0;
             }
 
             $join .= ' INNER JOIN `' . $px . 'category_product` cp ON cp.`id_product` = p.`id_product`'
                 . ' INNER JOIN `' . $px . 'category` c ON c.`id_category` = cp.`id_category`'
-                . ' AND c.`nleft` >= ' . (int) $category->nleft . ' AND c.`nright` <= ' . (int) $category->nright;
+                . ' AND (' . implode(' OR ', $zakresy) . ')';
         }
 
         if (($p['feature'] ?? '') !== '') {
@@ -199,8 +211,12 @@ final class CatalogTokens
         $idLang = (int) $this->context->language->id;
         $base = '';
 
-        if (($p['category'] ?? '') !== '' && (int) $p['category'] > 0) {
-            $base = $link->getCategoryLink((int) $p['category'], null, $idLang);
+        // Przy kilku działach („5,7”) adres prowadzi do pierwszego z nich:
+        // lista sklepu pokazuje jeden dział naraz.
+        $dzialy = self::categoryIds($p['category'] ?? '');
+
+        if ($dzialy !== []) {
+            $base = $link->getCategoryLink($dzialy[0], null, $idLang);
         } elseif (($p['manufacturer'] ?? '') !== '') {
             $idManufacturer = $this->manufacturerId($p['manufacturer']);
 
@@ -220,10 +236,38 @@ final class CatalogTokens
             return $base;
         }
 
-        $part = strtr($label, ['-' => '\\-']) . '-' . strtr($value, ['-' => '\\-']);
+        // Kilka wartości jednego filtra po kresce („Wózki narzędziowe|Wózki
+        // z wyposażeniem”): ps_facetedsearch zapisuje je po myślniku, jak
+        // przy zaznaczeniu kilku pól w jednym filtrze listy.
+        $values = array_values(array_filter(array_map('trim', explode('|', $value)), static fn (string $v): bool => $v !== ''));
+        $part = strtr($label, ['-' => '\\-']) . '-' . implode('-', array_map(
+            static fn (string $v): string => strtr($v, ['-' => '\\-']),
+            $values
+        ));
         $query = strtr($part, ['/' => '\\/']);
 
         return $base . (strpos($base, '?') === false ? '?' : '&') . 'q=' . urlencode($query);
+    }
+
+    /**
+     * Numery działów z parametru `category`: jeden („5”) albo kilka po
+     * przecinku („5,7”). Wpisy, które nie są numerem, odpadają.
+     *
+     * @return int[]
+     */
+    private static function categoryIds(string $raw): array
+    {
+        $ids = [];
+
+        foreach (explode(',', $raw) as $part) {
+            $id = (int) trim($part);
+
+            if ($id > 0 && !in_array($id, $ids, true)) {
+                $ids[] = $id;
+            }
+        }
+
+        return $ids;
     }
 
     private function manufacturerId(string $nameOrId): int

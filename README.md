@@ -58,8 +58,12 @@ visitor decide whether the block appears on a given page.
   two forms (`tool|tools`) or three for languages such as Polish
   (`narzędzie|narzędzia|narzędzi`: 1, 2 to 4, 5 and more). `products_url` starts from
   the category when one is given, otherwise from the brand page, and takes `label` when
-  the feature has its own URL name in the filter module. Counts are kept for an hour, or
-  until anything is saved in the module.
+  the feature has its own URL name in the filter module. `category` takes several
+  categories separated by commas (`category="5,7"`): the count covers all of them and the
+  link starts from the first. `value` in `products_url` takes several values separated by
+  a bar, ticked together in one filter, for example
+  `{{products_url category="4" label="Categories" value="Tool trolleys|Equipped trolleys"}}`.
+  Counts are kept for an hour, or until anything is saved in the module.
 - **Refresh and lazy loading.** A block can reload itself when the cart changes, for
   example a bar showing the amount missing to free shipping, and can load only when it
   scrolls into view. Blocks added to the page later, such as in a cart drawer or a

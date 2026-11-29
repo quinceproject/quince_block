@@ -4,6 +4,17 @@ All notable changes to this module are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the versioning follows
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.6] - 2026-11-29
+
+### Added
+
+- `{{products_count}}` and `{{products_url}}` take several categories separated by commas
+  (`category="5,7"`). The count covers all of them, each with its subcategories, and a
+  product in two of them counts once; the link starts from the first category.
+- `{{products_url}}` takes several values of one filter separated by a bar
+  (`value="Tool trolleys|Equipped trolleys"`) and ticks them together, the way
+  ps_facetedsearch writes them in the address.
+
 ## [0.1.5] - 2026-11-27
 
 ### Added
