@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="ModulesQuinceblockShop">
+    <body>
+
+      <trans-unit id="quince.block.this_preview_link_is_not_valid">
+        <source>This preview link is not valid.</source>
+        <target>Dieser Vorschaulink ist ungültig.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_preview">
+        <source>Block preview</source>
+        <target>Blockvorschau</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_of_the_block_title_visitors">
+        <source>Preview of the block "%title%". Visitors do not see this page.</source>
+        <target>Vorschau des Blocks „%title%“. Besucher sehen diese Seite nicht.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_a">
+        <source>Variant A</source>
+        <target>Variante A</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b">
+        <source>Variant B</source>
+        <target>Variante B</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_stock">
+        <source>In stock</source>
+        <target>Auf Lager</target>
+      </trans-unit>
+      <trans-unit id="quince.block.out_of_stock">
+        <source>Out of stock</source>
+        <target>Nicht auf Lager</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="de-DE" datatype="plaintext" original="ModulesQuinceblockAdmin">
+    <body>
+
+      <trans-unit id="quince.block.rules">
+        <source>Rules</source>
+        <target>Regeln</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_rules_decide_where_the_block">
+        <source>Include rules decide where the block shows, exclude rules hide it. With no include rule the block shows everywhere its hooks are.</source>
+        <target>Einschlussregeln legen fest, wo der Block angezeigt wird, Ausschlussregeln blenden ihn aus. Ohne Einschlussregel wird der Block überall angezeigt, wo seine Hooks sind.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.add_rule">
+        <source>Add rule</source>
+        <target>Regel hinzufügen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_shows_on">
+        <source>No rules. The block shows on every page where its hooks are.</source>
+        <target>Keine Regeln. Der Block wird auf jeder Seite angezeigt, auf der seine Hooks sind.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude">
+        <source>Exclude</source>
+        <target>Ausschließen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include">
+        <source>Include</source>
+        <target>Einschließen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit">
+        <source>Edit</source>
+        <target>Bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete">
+        <source>Delete</source>
+        <target>Löschen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit_rule">
+        <source>Edit rule</source>
+        <target>Regel bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_rule">
+        <source>New rule</source>
+        <target>Neue Regel</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_type">
+        <source>Rule type</source>
+        <target>Regeltyp</target>
+      </trans-unit>
+      <trans-unit id="quince.block.effect">
+        <source>Effect</source>
+        <target>Wirkung</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_show_when_it_matches">
+        <source>Include: show when it matches</source>
+        <target>Einschließen: anzeigen, wenn sie zutrifft</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude_hide_when_it_matches">
+        <source>Exclude: hide when it matches</source>
+        <target>Ausschließen: ausblenden, wenn sie zutrifft</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove">
+        <source>Remove</source>
+        <target>Entfernen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cancel">
+        <source>Cancel</source>
+        <target>Abbrechen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_rule">
+        <source>Save rule</source>
+        <target>Regel speichern</target>
+      </trans-unit>
+      <trans-unit id="quince.block.last_saved_date">
+        <source>Last saved: %date%</source>
+        <target>Zuletzt gespeichert: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.back_to_the_list">
+        <source>Back to the list</source>
+        <target>Zurück zur Liste</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_changes">
+        <source>Save changes</source>
+        <target>Änderungen speichern</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_block">
+        <source>Create block</source>
+        <target>Block erstellen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_this_rule">
+        <source>Remove this rule?</source>
+        <target>Diese Regel entfernen?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_to_search">
+        <source>Type to search...</source>
+        <target>Zum Suchen tippen...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nothing_found">
+        <source>Nothing found.</source>
+        <target>Nichts gefunden.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose">
+        <source>(choose)</source>
+        <target>(auswählen)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any">
+        <source>(any)</source>
+        <target>(beliebig)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_a_word_and_press_enter">
+        <source>Type a word and press Enter</source>
+        <target>Geben Sie ein Wort ein und drücken Sie Enter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.title">
+        <source>Title</source>
+        <target>Titel</target>
+      </trans-unit>
+      <trans-unit id="quince.block.seen_only_in_the_back_office">
+        <source>Seen only in the back office</source>
+        <target>Nur im Back-Office sichtbar</target>
+      </trans-unit>
+      <trans-unit id="quince.block.helps_you_find_the_block_in">
+        <source>Helps you find the block in this panel. Visitors do not see it.</source>
+        <target>Hilft Ihnen, den Block in diesem Bereich zu finden. Besucher sehen ihn nicht.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_shop">
+        <source>Shown in the shop</source>
+        <target>Im Shop angezeigt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content">
+        <source>Content</source>
+        <target>Inhalt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.display">
+        <source>Display</source>
+        <target>Anzeige</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test">
+        <source>A/B test</source>
+        <target>A/B-Test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.history">
+        <source>History</source>
+        <target>Verlauf</target>
+      </trans-unit>
+      <trans-unit id="quince.block.html_of_the_block_separately_for">
+        <source>HTML of the block, separately for each shop and language.</source>
+        <target>HTML des Blocks, getrennt für jeden Shop und jede Sprache.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop">
+        <source>Shop</source>
+        <target>Shop</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_content">
+        <source>no content</source>
+        <target>kein Inhalt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_hooks_the_block">
+        <source>Shown in the hooks the block is assigned to. Placeholders below are replaced with shop data.</source>
+        <target>Wird in den Hooks angezeigt, denen der Block zugewiesen ist. Die Platzhalter unten werden durch Shopdaten ersetzt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content">
+        <source>Variant B content</source>
+        <target>Inhalt der Variante B</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_to_half_of_the_visitors">
+        <source>Shown to half of the visitors while the A/B test is on.</source>
+        <target>Wird der Hälfte der Besucher angezeigt, solange der A/B-Test läuft.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_in_the_page_head">
+        <source>Code in the page head</source>
+        <target>Code im Seitenkopf</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_to_head_on_pages_where">
+        <source>Added to &lt;head&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Wird auf Seiten, auf denen der Block seine Regeln und seinen Zeitplan erfüllt, zu &lt;head&gt; hinzugefügt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_before_the_end_of_the">
+        <source>Code before the end of the page</source>
+        <target>Code vor dem Seitenende</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_before_body_on_pages_where">
+        <source>Added before &lt;/body&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Wird auf Seiten, auf denen der Block seine Regeln und seinen Zeitplan erfüllt, vor &lt;/body&gt; eingefügt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.placeholders">
+        <source>Placeholders</source>
+        <target>Platzhalter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.click_a_placeholder_to_insert_it">
+        <source>Click a placeholder to insert it where the cursor is in the last field you used.</source>
+        <target>Klicken Sie auf einen Platzhalter, um ihn an der Cursorposition im zuletzt verwendeten Feld einzufügen.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where">
+        <source>Where</source>
+        <target>Wo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks_put_the_block_in_a">
+        <source>Hooks put the block in a place on the page. Several blocks in one hook are shown by position, lowest first.</source>
+        <target>Hooks platzieren den Block an einer Stelle der Seite. Mehrere Blöcke in einem Hook werden nach Position angezeigt, die niedrigste zuerst.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks">
+        <source>Hooks</source>
+        <target>Hooks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.selected">
+        <source>selected</source>
+        <target>ausgewählt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.none">
+        <source>None</source>
+        <target>Keine</target>
+      </trans-unit>
+      <trans-unit id="quince.block.off">
+        <source>off</source>
+        <target>aus</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook_exists_yet">
+        <source>No hook exists yet.</source>
+        <target>Es gibt noch keinen Hook.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_hook">
+        <source>Create a hook</source>
+        <target>Hook erstellen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shops">
+        <source>Shops</source>
+        <target>Shops</target>
+      </trans-unit>
+      <trans-unit id="quince.block.also_shown_in_count_shops_outside">
+        <source>Also shown in %count% shops outside the current shop context. Switch the context to change them.</source>
+        <target>Wird außerdem in Shops außerhalb des aktuellen Shop-Kontexts angezeigt (%count%). Wechseln Sie den Kontext, um sie zu ändern.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.position">
+        <source>Position</source>
+        <target>Position</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when">
+        <source>When</source>
+        <target>Wann</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_fields_mean_no_limit_times">
+        <source>Empty fields mean no limit. Times follow the shop time zone.</source>
+        <target>Leere Felder bedeuten keine Begrenzung. Die Uhrzeiten richten sich nach der Zeitzone des Shops.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_date">
+        <source>From date</source>
+        <target>Ab Datum</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_date">
+        <source>To date</source>
+        <target>Bis Datum</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_hour">
+        <source>From hour</source>
+        <target>Ab Uhrzeit</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_hour">
+        <source>To hour</source>
+        <target>Bis Uhrzeit</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_end_hour_earlier_than_the">
+        <source>An end hour earlier than the start hour runs past midnight.</source>
+        <target>Eine Enduhrzeit vor der Startuhrzeit reicht über Mitternacht hinaus.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.days_of_the_week">
+        <source>Days of the week</source>
+        <target>Wochentage</target>
+      </trans-unit>
+      <trans-unit id="quince.block.mon">
+        <source>Mon</source>
+        <target>Mo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tue">
+        <source>Tue</source>
+        <target>Di</target>
+      </trans-unit>
+      <trans-unit id="quince.block.wed">
+        <source>Wed</source>
+        <target>Mi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.thu">
+        <source>Thu</source>
+        <target>Do</target>
+      </trans-unit>
+      <trans-unit id="quince.block.fri">
+        <source>Fri</source>
+        <target>Fr</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sat">
+        <source>Sat</source>
+        <target>Sa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sun">
+        <source>Sun</source>
+        <target>So</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_day_selected_means_every_day">
+        <source>No day selected means every day.</source>
+        <target>Kein ausgewählter Tag bedeutet jeden Tag.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rules_and_loading">
+        <source>Rules and loading</source>
+        <target>Regeln und Laden</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_the_block_when">
+        <source>Show the block when</source>
+        <target>Block anzeigen, wenn</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_include_rules_match">
+        <source>All include rules match</source>
+        <target>Alle Einschlussregeln zutreffen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_include_rule_matches">
+        <source>Any include rule matches</source>
+        <target>Eine beliebige Einschlussregel zutrifft</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_exclude_rule_that_matches_always">
+        <source>An exclude rule that matches always hides the block.</source>
+        <target>Eine zutreffende Ausschlussregel blendet den Block immer aus.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh">
+        <source>Refresh</source>
+        <target>Aktualisierung</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_when_the_cart_changes">
+        <source>Reload when the cart changes</source>
+        <target>Bei Änderung des Warenkorbs neu laden</target>
+      </trans-unit>
+      <trans-unit id="quince.block.for_blocks_that_show_cart_values">
+        <source>For blocks that show cart values, such as the amount missing to free shipping.</source>
+        <target>Für Blöcke, die Warenkorbwerte anzeigen, etwa den fehlenden Betrag bis zum kostenlosen Versand.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.lazy_loading">
+        <source>Lazy loading</source>
+        <target>Verzögertes Laden</target>
+      </trans-unit>
+      <trans-unit id="quince.block.load_when_it_scrolls_into_view">
+        <source>Load when it scrolls into view</source>
+        <target>Laden, wenn er in den sichtbaren Bereich gescrollt wird</target>
+      </trans-unit>
+      <trans-unit id="quince.block.speeds_up_the_page_for_blocks">
+        <source>Speeds up the page for blocks far below the fold.</source>
+        <target>Beschleunigt die Seite bei Blöcken weit unterhalb des ersten Bildschirms.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.half_of_the_visitors_see_the">
+        <source>Half of the visitors see the content, the other half the variant B content. Views and clicks are counted only with the visitor's consent to statistics.</source>
+        <target>Die Hälfte der Besucher sieht den Inhalt, die andere Hälfte den Inhalt der Variante B. Aufrufe und Klicks werden nur mit Einwilligung des Besuchers in Statistiken gezählt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.test">
+        <source>Test</source>
+        <target>Test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test_on">
+        <source>A/B test on</source>
+        <target>A/B-Test aktiv</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content_is_set_in">
+        <source>Variant B content is set in the Content section.</source>
+        <target>Der Inhalt der Variante B wird im Bereich Inhalt festgelegt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.winner">
+        <source>Winner</source>
+        <target>Gewinner</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_only_the_better_variant_once">
+        <source>Show only the better variant once the test is decided</source>
+        <target>Nur die bessere Variante anzeigen, sobald der Test entschieden ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_before_deciding">
+        <source>Views before deciding</source>
+        <target>Aufrufe vor der Entscheidung</target>
+      </trans-unit>
+      <trans-unit id="quince.block.per_variant_at_least_100">
+        <source>Per variant, at least 100.</source>
+        <target>Pro Variante, mindestens 100.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_in_the_shop">
+        <source>Preview in the shop</source>
+        <target>Vorschau im Shop</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_private_link_that_shows_the">
+        <source>A private link that shows the saved block even when it is switched off, outside its schedule or hidden by its rules. Anyone with the link can open it.</source>
+        <target>Ein privater Link, der den gespeicherten Block anzeigt, auch wenn er ausgeschaltet ist, außerhalb seines Zeitplans liegt oder durch seine Regeln ausgeblendet wird. Jeder mit dem Link kann ihn öffnen.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_link">
+        <source>Preview link</source>
+        <target>Vorschaulink</target>
+      </trans-unit>
+      <trans-unit id="quince.block.open">
+        <source>Open</source>
+        <target>Öffnen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_current_link_will_stop_working">
+        <source>The current link will stop working. Continue?</source>
+        <target>Der aktuelle Link funktioniert dann nicht mehr. Fortfahren?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_link">
+        <source>New link</source>
+        <target>Neuer Link</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_preview_link">
+        <source>Create a preview link</source>
+        <target>Vorschaulink erstellen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results">
+        <source>Results</source>
+        <target>Ergebnisse</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_days_shops_of_the_current">
+        <source>All days, shops of the current context.</source>
+        <target>Alle Tage, Shops des aktuellen Kontexts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_views_and_clicks_of">
+        <source>Clear the views and clicks of this block and start counting again?</source>
+        <target>Aufrufe und Klicks dieses Blocks zurücksetzen und neu zu zählen beginnen?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reset_the_test">
+        <source>Reset the test</source>
+        <target>Test zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant">
+        <source>Variant</source>
+        <target>Variante</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views">
+        <source>Views</source>
+        <target>Aufrufe</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clicks">
+        <source>Clicks</source>
+        <target>Klicks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ctr">
+        <source>CTR</source>
+        <target>CTR</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_content">
+        <source>A (content)</source>
+        <target>A (Inhalt)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.b_variant_b_content">
+        <source>B (variant B content)</source>
+        <target>B (Inhalt der Variante B)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results_appear_here_after_the_block">
+        <source>Results appear here after the block is saved.</source>
+        <target>Die Ergebnisse erscheinen hier, nachdem der Block gespeichert wurde.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_the_block_first_then_add">
+        <source>Save the block first, then add its rules.</source>
+        <target>Speichern Sie zuerst den Block und fügen Sie dann seine Regeln hinzu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_types_are_not_available_check">
+        <source>Rule types are not available. Check that the module files are complete.</source>
+        <target>Regeltypen sind nicht verfügbar. Prüfen Sie, ob die Moduldateien vollständig sind.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_block_is_saved_here_before">
+        <source>The block is saved here before every change, with its content, display settings and rules. The last %count% versions are kept.</source>
+        <target>Vor jeder Änderung wird der Block hier mit seinem Inhalt, seinen Anzeigeeinstellungen und Regeln gespeichert. Anzahl der aufbewahrten Versionen: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved">
+        <source>Saved</source>
+        <target>Gespeichert</target>
+      </trans-unit>
+      <trans-unit id="quince.block.employee">
+        <source>Employee</source>
+        <target>Mitarbeiter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.untitled_block">
+        <source>Untitled block</source>
+        <target>Block ohne Titel</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore_this_version_the_current_state">
+        <source>Restore this version? The current state is saved to the history first.</source>
+        <target>Diese Version wiederherstellen? Der aktuelle Stand wird zuerst im Verlauf gespeichert.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore">
+        <source>Restore</source>
+        <target>Wiederherstellen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_earlier_versions_yet_the_first">
+        <source>No earlier versions yet. The first one appears after the next change.</source>
+        <target>Noch keine früheren Versionen. Die erste erscheint nach der nächsten Änderung.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_block">
+        <source>New block</source>
+        <target>Neuer Block</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_by_title_or_id">
+        <source>Search by title or ID...</source>
+        <target>Nach Titel oder ID suchen...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_statuses">
+        <source>All statuses</source>
+        <target>Alle Status</target>
+      </trans-unit>
+      <trans-unit id="quince.block.active">
+        <source>Active</source>
+        <target>Aktiv</target>
+      </trans-unit>
+      <trans-unit id="quince.block.inactive">
+        <source>Inactive</source>
+        <target>Inaktiv</target>
+      </trans-unit>
+      <trans-unit id="quince.block.filter">
+        <source>Filter</source>
+        <target>Filtern</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear">
+        <source>Clear</source>
+        <target>Zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_on">
+        <source>Turn on</source>
+        <target>Einschalten</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_off">
+        <source>Turn off</source>
+        <target>Ausschalten</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_the_selected_blocks_with_their">
+        <source>Delete the selected blocks with their rules and statistics?</source>
+        <target>Die ausgewählten Blöcke mit ihren Regeln und Statistiken löschen?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_selected">
+        <source>Delete selected</source>
+        <target>Ausgewählte löschen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.select_all_rows_on_this_page">
+        <source>Select all rows on this page</source>
+        <target>Alle Zeilen auf dieser Seite auswählen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.id">
+        <source>ID</source>
+        <target>ID</target>
+      </trans-unit>
+      <trans-unit id="quince.block.schedule">
+        <source>Schedule</source>
+        <target>Zeitplan</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_rule_matches">
+        <source>Any rule matches</source>
+        <target>Eine beliebige Regel trifft zu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_rules_match">
+        <source>All rules match</source>
+        <target>Alle Regeln treffen zu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook">
+        <source>No hook</source>
+        <target>Kein Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_shop">
+        <source>No shop</source>
+        <target>Kein Shop</target>
+      </trans-unit>
+      <trans-unit id="quince.block.always">
+        <source>Always</source>
+        <target>Immer</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_switched_on">
+        <source>Block switched on</source>
+        <target>Block eingeschaltet</target>
+      </trans-unit>
+      <trans-unit id="quince.block.duplicate">
+        <source>Duplicate</source>
+        <target>Duplizieren</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_block_with_its_rules">
+        <source>Delete this block with its rules and statistics?</source>
+        <target>Diesen Block mit seinen Regeln und Statistiken löschen?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_matches_the_filter">
+        <source>No block matches the filter.</source>
+        <target>Kein Block entspricht dem Filter.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_blocks_yet_create_the_first">
+        <source>No blocks yet. Create the first one and assign it to a hook.</source>
+        <target>Noch keine Blöcke. Erstellen Sie den ersten und weisen Sie ihn einem Hook zu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_filter">
+        <source>Clear the filter</source>
+        <target>Filter zurücksetzen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_the_first_block">
+        <source>Create the first block</source>
+        <target>Ersten Block erstellen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_page_of_pages_total_blocks">
+        <source>Page %page% of %pages%, %total% blocks</source>
+        <target>Seite %page% von %pages%, Blöcke: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.total_blocks">
+        <source>%total% blocks</source>
+        <target>Blöcke: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_hook">
+        <source>New hook</source>
+        <target>Neuer Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_hook_is_a_place_in">
+        <source>A hook is a place in the theme. After creating it, put the code shown below in the theme template where the blocks should appear.</source>
+        <target>Ein Hook ist eine Stelle im Theme. Fügen Sie nach dem Erstellen den unten gezeigten Code in das Template des Themes ein, dort wo die Blöcke erscheinen sollen.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.name">
+        <source>Name</source>
+        <target>Name</target>
+      </trans-unit>
+      <trans-unit id="quince.block.homebanner">
+        <source>HomeBanner</source>
+        <target>HomeBanner</target>
+      </trans-unit>
+      <trans-unit id="quince.block.letters_digits_and_underscores">
+        <source>Letters, digits and underscores.</source>
+        <target>Buchstaben, Ziffern und Unterstriche.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.description">
+        <source>Description</source>
+        <target>Beschreibung</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where_the_hook_is_in_the">
+        <source>Where the hook is in the theme</source>
+        <target>Wo sich der Hook im Theme befindet</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_are_shown_in_it">
+        <source>Blocks are shown in it</source>
+        <target>Blöcke werden darin angezeigt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_hook">
+        <source>Create hook</source>
+        <target>Hook erstellen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks">
+        <source>Blocks</source>
+        <target>Blöcke</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_hook_blocks_assigned_to">
+        <source>Delete this hook? Blocks assigned to it stop showing there.</source>
+        <target>Diesen Hook löschen? Ihm zugewiesene Blöcke werden dort nicht mehr angezeigt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_the_theme">
+        <source>In the theme</source>
+        <target>Im Theme</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save">
+        <source>Save</source>
+        <target>Speichern</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hooks_yet_create_one_above">
+        <source>No hooks yet. Create one above, then assign blocks to it.</source>
+        <target>Noch keine Hooks. Erstellen Sie oben einen und weisen Sie ihm dann Blöcke zu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_connection_to_the_shop_check">
+        <source>No connection to the shop. Check your network and try again.</source>
+        <target>Keine Verbindung zum Shop. Prüfen Sie Ihr Netzwerk und versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.you_do_not_have_permission_to">
+        <source>You do not have permission to do this, or the page has expired. Reload the page and try again.</source>
+        <target>Sie haben keine Berechtigung dafür oder die Seite ist abgelaufen. Laden Sie die Seite neu und versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.something_went_wrong_reload_the_page">
+        <source>Something went wrong. Reload the page and try again.</source>
+        <target>Etwas ist schiefgelaufen. Laden Sie die Seite neu und versuchen Sie es erneut.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_it_this_cannot_be_undone">
+        <source>Remove it? This cannot be undone.</source>
+        <target>Entfernen? Dies kann nicht rückgängig gemacht werden.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved_for_shops">
+        <source>Saved for: %shops%</source>
+        <target>Gespeichert für: %shops%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_in_the_shop">
+        <source>Blocks in the shop</source>
+        <target>Blöcke im Shop</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh_after_cart_changes">
+        <source>Refresh after cart changes</source>
+        <target>Aktualisierung nach Warenkorbänderungen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_blocks_that_have_refreshing_switched">
+        <source>Reload blocks that have refreshing switched on</source>
+        <target>Blöcke mit eingeschalteter Aktualisierung neu laden</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when_off_no_block_is_reloaded">
+        <source>When off, no block is reloaded after adding to the cart, whatever its own setting.</source>
+        <target>Wenn ausgeschaltet, wird nach dem Hinzufügen zum Warenkorb kein Block neu geladen, unabhängig von seiner eigenen Einstellung.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.low_stock_threshold">
+        <source>Low stock threshold</source>
+        <target>Schwellenwert für niedrigen Bestand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_between_if_low_stock_and">
+        <source>Content between {{#if_low_stock}} and {{/if_low_stock}} shows when the product is in stock, at or below this quantity.</source>
+        <target>Inhalt zwischen {{#if_low_stock}} und {{/if_low_stock}} wird angezeigt, wenn das Produkt vorrätig ist und die Menge diesem Wert entspricht oder darunter liegt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.custom_css">
+        <source>Custom CSS</source>
+        <target>Eigenes CSS</target>
+      </trans-unit>
+      <trans-unit id="quince.block.styles_for_your_blocks_added_to">
+        <source>Styles for your blocks, added to every page of the shop. It is kept in the shop settings, so module updates do not overwrite it.</source>
+        <target>Stile für Ihre Blöcke, die auf jeder Seite des Shops eingebunden werden. Sie werden in den Shopeinstellungen gespeichert, daher überschreiben Modulaktualisierungen sie nicht.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_and_clicks_are_counted_only">
+        <source>Views and clicks are counted only for visitors who agreed to statistics, so the numbers are lower than the real traffic.</source>
+        <target>Aufrufe und Klicks werden nur für Besucher gezählt, die Statistiken zugestimmt haben, daher sind die Zahlen niedriger als der tatsächliche Traffic.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from">
+        <source>From</source>
+        <target>Von</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to">
+        <source>To</source>
+        <target>Bis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show">
+        <source>Show</source>
+        <target>Anzeigen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block">
+        <source>Block</source>
+        <target>Block</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_views_in_this_period">
+        <source>No views in this period.</source>
+        <target>Keine Aufrufe in diesem Zeitraum.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown">
+        <source>Shown</source>
+        <target>Angezeigt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hidden">
+        <source>Hidden</source>
+        <target>Ausgeblendet</target>
+      </trans-unit>
+      <trans-unit id="quince.block.depends_on_the_visitor">
+        <source>Depends on the visitor</source>
+        <target>Hängt vom Besucher ab</target>
+      </trans-unit>
+      <trans-unit id="quince.block.matches">
+        <source>Matches</source>
+        <target>Trifft zu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.does_not_match">
+        <source>Does not match</source>
+        <target>Trifft nicht zu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_known">
+        <source>Not known</source>
+        <target>Unbekannt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.home_page">
+        <source>Home page</source>
+        <target>Startseite</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category">
+        <source>Category</source>
+        <target>Kategorie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cart">
+        <source>Cart</source>
+        <target>Warenkorb</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checkout">
+        <source>Checkout</source>
+        <target>Bestellung</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cms_page">
+        <source>CMS page</source>
+        <target>CMS-Seite</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_results">
+        <source>Search results</source>
+        <target>Suchergebnisse</target>
+      </trans-unit>
+      <trans-unit id="quince.block.brand_page">
+        <source>Brand page</source>
+        <target>Markenseite</target>
+      </trans-unit>
+      <trans-unit id="quince.block.supplier_page">
+        <source>Supplier page</source>
+        <target>Lieferantenseite</target>
+      </trans-unit>
+      <trans-unit id="quince.block.other_pages">
+        <source>Other pages</source>
+        <target>Sonstige Seiten</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_tester">
+        <source>Block tester</source>
+        <target>Blocktester</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checks_whether_a_block_shows_on">
+        <source>Checks whether a block shows on a given page and why, rule by rule, the same way the shop does. Rules about the signed in customer, the cart or the device cannot be checked here and are marked as not known.</source>
+        <target>Prüft, ob ein Block auf einer bestimmten Seite angezeigt wird und warum, Regel für Regel, genau wie der Shop. Regeln zum angemeldeten Kunden, zum Warenkorb oder zum Gerät lassen sich hier nicht prüfen und sind als unbekannt markiert.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_blocks_or_all_in_the">
+        <source>All blocks (or all in the hook)</source>
+        <target>Alle Blöcke (oder alle im Hook)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_hook">
+        <source>Any hook</source>
+        <target>Beliebiger Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_type">
+        <source>Page type</source>
+        <target>Seitentyp</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_the_product_or_category">
+        <source>From the product or category</source>
+        <target>Aus dem Produkt oder der Kategorie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product_id">
+        <source>Product ID</source>
+        <target>Produkt-ID</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category_id_listing">
+        <source>Category ID (listing)</source>
+        <target>Kategorie-ID (Listing)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.date_and_time">
+        <source>Date and time</source>
+        <target>Datum und Uhrzeit</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_means_now">
+        <source>Empty means now.</source>
+        <target>Leer bedeutet jetzt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.language">
+        <source>Language</source>
+        <target>Sprache</target>
+      </trans-unit>
+      <trans-unit id="quince.block.visitor">
+        <source>Visitor</source>
+        <target>Besucher</target>
+      </trans-unit>
+      <trans-unit id="quince.block.country">
+        <source>Country</source>
+        <target>Land</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_given">
+        <source>Not given</source>
+        <target>Nicht angegeben</target>
+      </trans-unit>
+      <trans-unit id="quince.block.currency">
+        <source>Currency</source>
+        <target>Währung</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop_default">
+        <source>Shop default</source>
+        <target>Shop-Standard</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_phrase">
+        <source>Search phrase</source>
+        <target>Suchbegriff</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_address">
+        <source>Page address</source>
+        <target>Seitenadresse</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_parameter">
+        <source>UTM parameter</source>
+        <target>UTM-Parameter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_value">
+        <source>UTM value</source>
+        <target>UTM-Wert</target>
+      </trans-unit>
+      <trans-unit id="quince.block.run_the_test">
+        <source>Run the test</source>
+        <target>Test ausführen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule">
+        <source>Rule</source>
+        <target>Regel</target>
+      </trans-unit>
+      <trans-unit id="quince.block.result">
+        <source>Result</source>
+        <target>Ergebnis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_is_not">
+        <source>No rules: the block is not limited by rules.</source>
+        <target>Keine Regeln: Der Block ist nicht durch Regeln eingeschränkt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_to_test_for_these">
+        <source>No block to test for these settings.</source>
+        <target>Kein Block zum Prüfen für diese Einstellungen.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.export">
+        <source>Export</source>
+        <target>Export</target>
+      </trans-unit>
+      <trans-unit id="quince.block.downloads_all_blocks_with_their_content">
+        <source>Downloads all blocks with their content in every shop and language, hooks and rules as a JSON file. Statistics and history are not included.</source>
+        <target>Lädt alle Blöcke mit ihrem Inhalt in jedem Shop und jeder Sprache, Hooks und Regeln als JSON-Datei herunter. Statistiken und Verlauf sind nicht enthalten.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.download_json">
+        <source>Download JSON</source>
+        <target>JSON herunterladen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.import">
+        <source>Import</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="quince.block.adds_blocks_from_a_file_exported">
+        <source>Adds blocks from a file exported here. The whole file is checked first and saved at once: if anything is wrong, nothing changes. Hooks are matched by name and created when missing.</source>
+        <target>Fügt Blöcke aus einer hier exportierten Datei hinzu. Die gesamte Datei wird zuerst geprüft und in einem Schritt gespeichert: Ist etwas fehlerhaft, ändert sich nichts. Hooks werden anhand des Namens zugeordnet und erstellt, wenn sie fehlen.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_file_chosen">
+        <source>No file chosen</source>
+        <target>Keine Datei ausgewählt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_json_file_from_the_export">
+        <source>A .json file from the export above.</source>
+        <target>Eine .json-Datei aus dem Export oben.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose_a_file">
+        <source>Choose a file</source>
+        <target>Datei auswählen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_current_blocks_their_rules_and">
+        <source>All current blocks, their rules and statistics will be deleted first. Continue?</source>
+        <target>Zuerst werden alle aktuellen Blöcke, ihre Regeln und Statistiken gelöscht. Fortfahren?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_all_current_blocks_before_importing">
+        <source>Delete all current blocks before importing</source>
+        <target>Alle aktuellen Blöcke vor dem Import löschen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.quince_block">
+        <source>Quince Block</source>
+        <target>Quince Block</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_blocks_with_display_rules_a">
+        <source>Content blocks with display rules, a schedule and A/B tests, shown in hooks of your own.</source>
+        <target>Inhaltsblöcke mit Anzeigeregeln, Zeitplan und A/B-Tests, angezeigt in eigenen Hooks.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.uninstall_the_module_all_blocks_their">
+        <source>Uninstall the module? All blocks, their rules and statistics will be removed.</source>
+        <target>Modul deinstallieren? Alle Blöcke, ihre Regeln und Statistiken werden entfernt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_stock">
+        <source>In stock</source>
+        <target>Auf Lager</target>
+      </trans-unit>
+      <trans-unit id="quince.block.out_of_stock">
+        <source>Out of stock</source>
+        <target>Nicht auf Lager</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.brand_id">
+        <source>Brand ID (brand page)</source>
+        <target>Marken-ID (Markenseite)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.supplier_id">
+        <source>Supplier ID (supplier page)</source>
+        <target>Lieferanten-ID (Lieferantenseite)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.edit_block">
+        <source>Edit block</source>
+        <target>Block bearbeiten</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.statistics">
+        <source>Statistics</source>
+        <target>Statistiken</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.tools">
+        <source>Tools</source>
+        <target>Werkzeuge</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.settings">
+        <source>Settings</source>
+        <target>Einstellungen</target>
+      </trans-unit>
+
+      <trans-unit id="quince.block.ph.group_shop">
+        <source>Shop and customer</source>
+        <target>Shop und Kunde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.shop_name">
+        <source>Shop name</source>
+        <target>Shopname</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.customer_name">
+        <source>Customer first name (signed in only)</source>
+        <target>Vorname des Kunden (nur angemeldet)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_name">
+        <source>Product name</source>
+        <target>Produktname</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.reference">
+        <source>Reference</source>
+        <target>Artikelnummer</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.ean13">
+        <source>EAN-13</source>
+        <target>EAN-13</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.brand">
+        <source>Brand</source>
+        <target>Marke</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_name">
+        <source>Default category name</source>
+        <target>Name der Standardkategorie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_description">
+        <source>Default category description (plain text)</source>
+        <target>Beschreibung der Standardkategorie (nur Text)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_url">
+        <source>Product address</source>
+        <target>Produktadresse</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.add_to_cart_url">
+        <source>Add to cart address</source>
+        <target>Adresse zum Hinzufügen in den Warenkorb</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price">
+        <source>Price tax incl.</source>
+        <target>Preis inkl. MwSt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price_without_tax">
+        <source>Price tax excl.</source>
+        <target>Preis zzgl. MwSt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_status">
+        <source>Stock status</source>
+        <target>Lagerstatus</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_quantity">
+        <source>Stock quantity</source>
+        <target>Lagerbestand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.weight">
+        <source>Weight</source>
+        <target>Gewicht</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total">
+        <source>Cart total without shipping</source>
+        <target>Warenkorbsumme ohne Versand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total_with_shipping">
+        <source>Cart total with shipping</source>
+        <target>Warenkorbsumme mit Versand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_products_count">
+        <source>Number of products in cart</source>
+        <target>Anzahl der Produkte im Warenkorb</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_free_shipping">
+        <source>Free shipping</source>
+        <target>Kostenloser Versand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_threshold">
+        <source>Free shipping threshold</source>
+        <target>Schwelle für kostenlosen Versand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining">
+        <source>Amount missing to free shipping</source>
+        <target>Fehlender Betrag bis zum kostenlosen Versand</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining_raw">
+        <source>Amount missing to free shipping, as a number</source>
+        <target>Fehlender Betrag bis zum kostenlosen Versand, als Zahl</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_progress">
+        <source>Progress to free shipping in percent</source>
+        <target>Fortschritt zum kostenlosen Versand in Prozent</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_achieved">
+        <source>Free shipping reached (1 or 0)</source>
+        <target>Kostenloser Versand erreicht (1 oder 0)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_conditions">
+        <source>Conditions</source>
+        <target>Bedingungen</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_not_achieved">
+        <source>Shown until free shipping is reached</source>
+        <target>Angezeigt, bis der kostenlose Versand erreicht ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_achieved">
+        <source>Shown when free shipping is reached</source>
+        <target>Angezeigt, wenn der kostenlose Versand erreicht ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_in_stock">
+        <source>Shown when the product is in stock</source>
+        <target>Angezeigt, wenn das Produkt auf Lager ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_out_of_stock">
+        <source>Shown when the product is out of stock</source>
+        <target>Angezeigt, wenn das Produkt nicht auf Lager ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_low_stock">
+        <source>Shown when the product stock is low</source>
+        <target>Angezeigt, wenn der Lagerbestand des Produkts niedrig ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_on_sale">
+        <source>Shown when the product has a discount</source>
+        <target>Angezeigt, wenn das Produkt einen Rabatt hat</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_has_manufacturer">
+        <source>Shown when the product has a brand</source>
+        <target>Angezeigt, wenn das Produkt eine Marke hat</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_new_product">
+        <source>Shown when the product is new</source>
+        <target>Angezeigt, wenn das Produkt neu ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_empty">
+        <source>Shown when the cart is empty</source>
+        <target>Angezeigt, wenn der Warenkorb leer ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_not_empty">
+        <source>Shown when the cart is not empty</source>
+        <target>Angezeigt, wenn der Warenkorb nicht leer ist</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_logged_in">
+        <source>Shown to signed in customers</source>
+        <target>Angemeldeten Kunden angezeigt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_guest">
+        <source>Shown to visitors who are not signed in</source>
+        <target>Nicht angemeldeten Besuchern angezeigt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_catalogue">
+        <source>Catalogue</source>
+        <target>Katalog</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_count">
+        <source>Number of active products matching the brand, category (with subcategories) and feature value. Leave out what you do not need. "words" adds the word in the right form: one|few|many or one|many</source>
+        <target>Anzahl der aktiven Produkte, die zu Marke, Kategorie (mit Unterkategorien) und Eigenschaftswert passen. Lassen Sie weg, was Sie nicht benötigen. „words“ fügt das Wort in der passenden Form hinzu: eins|wenige|viele oder eins|viele</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_url">
+        <source>Address of the category, or of the brand page, with the feature value selected in the filters</source>
+        <target>Adresse der Kategorie oder der Markenseite, mit dem in den Filtern ausgewählten Eigenschaftswert</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

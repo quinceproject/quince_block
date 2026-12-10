@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="ModulesQuinceblockAdmin">
+    <body>
+
+      <trans-unit id="quince.block.rules">
+        <source>Rules</source>
+        <target>Pravidlá</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_rules_decide_where_the_block">
+        <source>Include rules decide where the block shows, exclude rules hide it. With no include rule the block shows everywhere its hooks are.</source>
+        <target>Zahŕňajúce pravidlá určujú, kde sa blok zobrazí, vylučujúce pravidlá ho skryjú. Bez zahŕňajúceho pravidla sa blok zobrazuje všade, kde sú jeho hooky.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.add_rule">
+        <source>Add rule</source>
+        <target>Pridať pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_shows_on">
+        <source>No rules. The block shows on every page where its hooks are.</source>
+        <target>Žiadne pravidlá. Blok sa zobrazuje na každej stránke, na ktorej sú jeho hooky.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude">
+        <source>Exclude</source>
+        <target>Vylúčiť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include">
+        <source>Include</source>
+        <target>Zahrnúť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit">
+        <source>Edit</source>
+        <target>Upraviť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete">
+        <source>Delete</source>
+        <target>Odstrániť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit_rule">
+        <source>Edit rule</source>
+        <target>Upraviť pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_rule">
+        <source>New rule</source>
+        <target>Nové pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_type">
+        <source>Rule type</source>
+        <target>Typ pravidla</target>
+      </trans-unit>
+      <trans-unit id="quince.block.effect">
+        <source>Effect</source>
+        <target>Účinok</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_show_when_it_matches">
+        <source>Include: show when it matches</source>
+        <target>Zahrnúť: zobraziť, keď sa zhoduje</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude_hide_when_it_matches">
+        <source>Exclude: hide when it matches</source>
+        <target>Vylúčiť: skryť, keď sa zhoduje</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove">
+        <source>Remove</source>
+        <target>Odobrať</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cancel">
+        <source>Cancel</source>
+        <target>Zrušiť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_rule">
+        <source>Save rule</source>
+        <target>Uložiť pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.last_saved_date">
+        <source>Last saved: %date%</source>
+        <target>Naposledy uložené: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.back_to_the_list">
+        <source>Back to the list</source>
+        <target>Späť na zoznam</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_changes">
+        <source>Save changes</source>
+        <target>Uložiť zmeny</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_block">
+        <source>Create block</source>
+        <target>Vytvoriť blok</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_this_rule">
+        <source>Remove this rule?</source>
+        <target>Odobrať toto pravidlo?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_to_search">
+        <source>Type to search...</source>
+        <target>Zadajte text na vyhľadanie...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nothing_found">
+        <source>Nothing found.</source>
+        <target>Nič sa nenašlo.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose">
+        <source>(choose)</source>
+        <target>(vyberte)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any">
+        <source>(any)</source>
+        <target>(ľubovoľné)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_a_word_and_press_enter">
+        <source>Type a word and press Enter</source>
+        <target>Zadajte slovo a stlačte Enter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.title">
+        <source>Title</source>
+        <target>Názov</target>
+      </trans-unit>
+      <trans-unit id="quince.block.seen_only_in_the_back_office">
+        <source>Seen only in the back office</source>
+        <target>Viditeľné len v administrácii</target>
+      </trans-unit>
+      <trans-unit id="quince.block.helps_you_find_the_block_in">
+        <source>Helps you find the block in this panel. Visitors do not see it.</source>
+        <target>Pomáha nájsť blok v tomto paneli. Návštevníci ho nevidia.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_shop">
+        <source>Shown in the shop</source>
+        <target>Zobrazený v obchode</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content">
+        <source>Content</source>
+        <target>Obsah</target>
+      </trans-unit>
+      <trans-unit id="quince.block.display">
+        <source>Display</source>
+        <target>Zobrazenie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test">
+        <source>A/B test</source>
+        <target>A/B test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.history">
+        <source>History</source>
+        <target>História</target>
+      </trans-unit>
+      <trans-unit id="quince.block.html_of_the_block_separately_for">
+        <source>HTML of the block, separately for each shop and language.</source>
+        <target>HTML kód bloku, osobitne pre každý obchod a jazyk.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop">
+        <source>Shop</source>
+        <target>Obchod</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_content">
+        <source>no content</source>
+        <target>žiadny obsah</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_hooks_the_block">
+        <source>Shown in the hooks the block is assigned to. Placeholders below are replaced with shop data.</source>
+        <target>Zobrazuje sa v hookoch, ku ktorým je blok priradený. Značky uvedené nižšie sa nahrádzajú údajmi obchodu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content">
+        <source>Variant B content</source>
+        <target>Obsah variantu B</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_to_half_of_the_visitors">
+        <source>Shown to half of the visitors while the A/B test is on.</source>
+        <target>Zobrazuje sa polovici návštevníkov, kým je A/B test zapnutý.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_in_the_page_head">
+        <source>Code in the page head</source>
+        <target>Kód v hlavičke stránky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_to_head_on_pages_where">
+        <source>Added to &lt;head&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Pridáva sa do &lt;head&gt; na stránkach, na ktorých blok spĺňa svoje pravidlá a harmonogram.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_before_the_end_of_the">
+        <source>Code before the end of the page</source>
+        <target>Kód pred koncom stránky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_before_body_on_pages_where">
+        <source>Added before &lt;/body&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Pridáva sa pred &lt;/body&gt; na stránkach, na ktorých blok spĺňa svoje pravidlá a harmonogram.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.placeholders">
+        <source>Placeholders</source>
+        <target>Značky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.click_a_placeholder_to_insert_it">
+        <source>Click a placeholder to insert it where the cursor is in the last field you used.</source>
+        <target>Kliknutím na značku ju vložíte na miesto kurzora v naposledy použitom poli.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where">
+        <source>Where</source>
+        <target>Kde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks_put_the_block_in_a">
+        <source>Hooks put the block in a place on the page. Several blocks in one hook are shown by position, lowest first.</source>
+        <target>Hooky umiestňujú blok na určité miesto stránky. Viac blokov v jednom hooku sa zobrazuje podľa pozície, od najnižšej.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks">
+        <source>Hooks</source>
+        <target>Hooky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.selected">
+        <source>selected</source>
+        <target>vybrané</target>
+      </trans-unit>
+      <trans-unit id="quince.block.none">
+        <source>None</source>
+        <target>Žiadne</target>
+      </trans-unit>
+      <trans-unit id="quince.block.off">
+        <source>off</source>
+        <target>vypnutý</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook_exists_yet">
+        <source>No hook exists yet.</source>
+        <target>Zatiaľ neexistuje žiadny hook.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_hook">
+        <source>Create a hook</source>
+        <target>Vytvoriť hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shops">
+        <source>Shops</source>
+        <target>Obchody</target>
+      </trans-unit>
+      <trans-unit id="quince.block.also_shown_in_count_shops_outside">
+        <source>Also shown in %count% shops outside the current shop context. Switch the context to change them.</source>
+        <target>Zobrazuje sa aj v obchodoch mimo aktuálneho kontextu obchodu (%count%). Ak ich chcete zmeniť, prepnite kontext.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.position">
+        <source>Position</source>
+        <target>Pozícia</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when">
+        <source>When</source>
+        <target>Kedy</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_fields_mean_no_limit_times">
+        <source>Empty fields mean no limit. Times follow the shop time zone.</source>
+        <target>Prázdne pole znamená bez obmedzenia. Časy sa riadia časovým pásmom obchodu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_date">
+        <source>From date</source>
+        <target>Dátum od</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_date">
+        <source>To date</source>
+        <target>Dátum do</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_hour">
+        <source>From hour</source>
+        <target>Hodina od</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_hour">
+        <source>To hour</source>
+        <target>Hodina do</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_end_hour_earlier_than_the">
+        <source>An end hour earlier than the start hour runs past midnight.</source>
+        <target>Koncová hodina skoršia ako začiatočná znamená rozsah cez polnoc.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.days_of_the_week">
+        <source>Days of the week</source>
+        <target>Dni v týždni</target>
+      </trans-unit>
+      <trans-unit id="quince.block.mon">
+        <source>Mon</source>
+        <target>Po</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tue">
+        <source>Tue</source>
+        <target>Ut</target>
+      </trans-unit>
+      <trans-unit id="quince.block.wed">
+        <source>Wed</source>
+        <target>St</target>
+      </trans-unit>
+      <trans-unit id="quince.block.thu">
+        <source>Thu</source>
+        <target>Št</target>
+      </trans-unit>
+      <trans-unit id="quince.block.fri">
+        <source>Fri</source>
+        <target>Pi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sat">
+        <source>Sat</source>
+        <target>So</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sun">
+        <source>Sun</source>
+        <target>Ne</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_day_selected_means_every_day">
+        <source>No day selected means every day.</source>
+        <target>Ak nie je vybraný žiadny deň, platí každý deň.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rules_and_loading">
+        <source>Rules and loading</source>
+        <target>Pravidlá a načítanie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_the_block_when">
+        <source>Show the block when</source>
+        <target>Zobraziť blok, keď</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_include_rules_match">
+        <source>All include rules match</source>
+        <target>Zhodujú sa všetky zahŕňajúce pravidlá</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_include_rule_matches">
+        <source>Any include rule matches</source>
+        <target>Zhoduje sa ľubovoľné zahŕňajúce pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_exclude_rule_that_matches_always">
+        <source>An exclude rule that matches always hides the block.</source>
+        <target>Zhodujúce sa vylučujúce pravidlo blok vždy skryje.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh">
+        <source>Refresh</source>
+        <target>Obnovovanie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_when_the_cart_changes">
+        <source>Reload when the cart changes</source>
+        <target>Znova načítať po zmene košíka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.for_blocks_that_show_cart_values">
+        <source>For blocks that show cart values, such as the amount missing to free shipping.</source>
+        <target>Pre bloky, ktoré zobrazujú údaje košíka, napríklad sumu chýbajúcu do dopravy zadarmo.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.lazy_loading">
+        <source>Lazy loading</source>
+        <target>Oneskorené načítanie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.load_when_it_scrolls_into_view">
+        <source>Load when it scrolls into view</source>
+        <target>Načítať, keď sa zobrazí na obrazovke</target>
+      </trans-unit>
+      <trans-unit id="quince.block.speeds_up_the_page_for_blocks">
+        <source>Speeds up the page for blocks far below the fold.</source>
+        <target>Zrýchľuje stránku, ak je blok ďaleko pod prvou obrazovkou.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.half_of_the_visitors_see_the">
+        <source>Half of the visitors see the content, the other half the variant B content. Views and clicks are counted only with the visitor's consent to statistics.</source>
+        <target>Polovica návštevníkov vidí obsah, druhá polovica obsah variantu B. Zobrazenia a kliknutia sa počítajú len so súhlasom návštevníka so štatistikami.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.test">
+        <source>Test</source>
+        <target>Test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test_on">
+        <source>A/B test on</source>
+        <target>A/B test zapnutý</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content_is_set_in">
+        <source>Variant B content is set in the Content section.</source>
+        <target>Obsah variantu B nastavíte v sekcii Obsah.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.winner">
+        <source>Winner</source>
+        <target>Víťaz</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_only_the_better_variant_once">
+        <source>Show only the better variant once the test is decided</source>
+        <target>Po rozhodnutí testu zobrazovať len lepší variant</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_before_deciding">
+        <source>Views before deciding</source>
+        <target>Zobrazenia pred rozhodnutím</target>
+      </trans-unit>
+      <trans-unit id="quince.block.per_variant_at_least_100">
+        <source>Per variant, at least 100.</source>
+        <target>Na variant, najmenej 100.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_in_the_shop">
+        <source>Preview in the shop</source>
+        <target>Náhľad v obchode</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_private_link_that_shows_the">
+        <source>A private link that shows the saved block even when it is switched off, outside its schedule or hidden by its rules. Anyone with the link can open it.</source>
+        <target>Súkromný odkaz, ktorý zobrazí uložený blok, aj keď je vypnutý, mimo harmonogramu alebo skrytý pravidlami. Otvoriť ho môže ktokoľvek, kto má odkaz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_link">
+        <source>Preview link</source>
+        <target>Odkaz na náhľad</target>
+      </trans-unit>
+      <trans-unit id="quince.block.open">
+        <source>Open</source>
+        <target>Otvoriť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_current_link_will_stop_working">
+        <source>The current link will stop working. Continue?</source>
+        <target>Aktuálny odkaz prestane fungovať. Pokračovať?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_link">
+        <source>New link</source>
+        <target>Nový odkaz</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_preview_link">
+        <source>Create a preview link</source>
+        <target>Vytvoriť odkaz na náhľad</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results">
+        <source>Results</source>
+        <target>Výsledky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_days_shops_of_the_current">
+        <source>All days, shops of the current context.</source>
+        <target>Všetky dni, obchody aktuálneho kontextu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_views_and_clicks_of">
+        <source>Clear the views and clicks of this block and start counting again?</source>
+        <target>Vynulovať zobrazenia a kliknutia tohto bloku a začať počítať odznova?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reset_the_test">
+        <source>Reset the test</source>
+        <target>Resetovať test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant">
+        <source>Variant</source>
+        <target>Variant</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views">
+        <source>Views</source>
+        <target>Zobrazenia</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clicks">
+        <source>Clicks</source>
+        <target>Kliknutia</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ctr">
+        <source>CTR</source>
+        <target>CTR</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_content">
+        <source>A (content)</source>
+        <target>A (obsah)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.b_variant_b_content">
+        <source>B (variant B content)</source>
+        <target>B (obsah variantu B)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results_appear_here_after_the_block">
+        <source>Results appear here after the block is saved.</source>
+        <target>Výsledky sa tu zobrazia po uložení bloku.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_the_block_first_then_add">
+        <source>Save the block first, then add its rules.</source>
+        <target>Najprv uložte blok, potom pridajte jeho pravidlá.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_types_are_not_available_check">
+        <source>Rule types are not available. Check that the module files are complete.</source>
+        <target>Typy pravidiel nie sú dostupné. Skontrolujte, či sú súbory modulu úplné.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_block_is_saved_here_before">
+        <source>The block is saved here before every change, with its content, display settings and rules. The last %count% versions are kept.</source>
+        <target>Pred každou zmenou sa blok uloží sem spolu s obsahom, nastaveniami zobrazenia a pravidlami. Počet uchovávaných verzií: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved">
+        <source>Saved</source>
+        <target>Uložené</target>
+      </trans-unit>
+      <trans-unit id="quince.block.employee">
+        <source>Employee</source>
+        <target>Zamestnanec</target>
+      </trans-unit>
+      <trans-unit id="quince.block.untitled_block">
+        <source>Untitled block</source>
+        <target>Blok bez názvu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore_this_version_the_current_state">
+        <source>Restore this version? The current state is saved to the history first.</source>
+        <target>Obnoviť túto verziu? Aktuálny stav sa najprv uloží do histórie.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore">
+        <source>Restore</source>
+        <target>Obnoviť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_earlier_versions_yet_the_first">
+        <source>No earlier versions yet. The first one appears after the next change.</source>
+        <target>Zatiaľ nie sú žiadne staršie verzie. Prvá sa zobrazí po ďalšej zmene.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_block">
+        <source>New block</source>
+        <target>Nový blok</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_by_title_or_id">
+        <source>Search by title or ID...</source>
+        <target>Hľadať podľa názvu alebo ID...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_statuses">
+        <source>All statuses</source>
+        <target>Všetky stavy</target>
+      </trans-unit>
+      <trans-unit id="quince.block.active">
+        <source>Active</source>
+        <target>Aktívny</target>
+      </trans-unit>
+      <trans-unit id="quince.block.inactive">
+        <source>Inactive</source>
+        <target>Neaktívny</target>
+      </trans-unit>
+      <trans-unit id="quince.block.filter">
+        <source>Filter</source>
+        <target>Filtrovať</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear">
+        <source>Clear</source>
+        <target>Vymazať</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_on">
+        <source>Turn on</source>
+        <target>Zapnúť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_off">
+        <source>Turn off</source>
+        <target>Vypnúť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_the_selected_blocks_with_their">
+        <source>Delete the selected blocks with their rules and statistics?</source>
+        <target>Odstrániť vybrané bloky spolu s ich pravidlami a štatistikami?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_selected">
+        <source>Delete selected</source>
+        <target>Odstrániť vybrané</target>
+      </trans-unit>
+      <trans-unit id="quince.block.select_all_rows_on_this_page">
+        <source>Select all rows on this page</source>
+        <target>Vybrať všetky riadky na tejto stránke</target>
+      </trans-unit>
+      <trans-unit id="quince.block.id">
+        <source>ID</source>
+        <target>ID</target>
+      </trans-unit>
+      <trans-unit id="quince.block.schedule">
+        <source>Schedule</source>
+        <target>Harmonogram</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_rule_matches">
+        <source>Any rule matches</source>
+        <target>Zhoduje sa ľubovoľné pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_rules_match">
+        <source>All rules match</source>
+        <target>Zhodujú sa všetky pravidlá</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook">
+        <source>No hook</source>
+        <target>Žiadny hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_shop">
+        <source>No shop</source>
+        <target>Žiadny obchod</target>
+      </trans-unit>
+      <trans-unit id="quince.block.always">
+        <source>Always</source>
+        <target>Vždy</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_switched_on">
+        <source>Block switched on</source>
+        <target>Blok zapnutý</target>
+      </trans-unit>
+      <trans-unit id="quince.block.duplicate">
+        <source>Duplicate</source>
+        <target>Duplikovať</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_block_with_its_rules">
+        <source>Delete this block with its rules and statistics?</source>
+        <target>Odstrániť tento blok spolu s jeho pravidlami a štatistikami?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_matches_the_filter">
+        <source>No block matches the filter.</source>
+        <target>Filtru nezodpovedá žiadny blok.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_blocks_yet_create_the_first">
+        <source>No blocks yet. Create the first one and assign it to a hook.</source>
+        <target>Zatiaľ nie sú žiadne bloky. Vytvorte prvý a priraďte ho k hooku.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_filter">
+        <source>Clear the filter</source>
+        <target>Vymazať filter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_the_first_block">
+        <source>Create the first block</source>
+        <target>Vytvoriť prvý blok</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_page_of_pages_total_blocks">
+        <source>Page %page% of %pages%, %total% blocks</source>
+        <target>Strana %page% z %pages%, počet blokov: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.total_blocks">
+        <source>%total% blocks</source>
+        <target>Počet blokov: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_hook">
+        <source>New hook</source>
+        <target>Nový hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_hook_is_a_place_in">
+        <source>A hook is a place in the theme. After creating it, put the code shown below in the theme template where the blocks should appear.</source>
+        <target>Hook je miesto v motíve. Po jeho vytvorení vložte kód zobrazený nižšie do šablóny motívu tam, kde sa majú zobrazovať bloky.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.name">
+        <source>Name</source>
+        <target>Názov</target>
+      </trans-unit>
+      <trans-unit id="quince.block.homebanner">
+        <source>HomeBanner</source>
+        <target>HomeBanner</target>
+      </trans-unit>
+      <trans-unit id="quince.block.letters_digits_and_underscores">
+        <source>Letters, digits and underscores.</source>
+        <target>Písmená, číslice a podčiarkovníky.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.description">
+        <source>Description</source>
+        <target>Popis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where_the_hook_is_in_the">
+        <source>Where the hook is in the theme</source>
+        <target>Kde sa hook nachádza v motíve</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_are_shown_in_it">
+        <source>Blocks are shown in it</source>
+        <target>Zobrazujú sa v ňom bloky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_hook">
+        <source>Create hook</source>
+        <target>Vytvoriť hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks">
+        <source>Blocks</source>
+        <target>Bloky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_hook_blocks_assigned_to">
+        <source>Delete this hook? Blocks assigned to it stop showing there.</source>
+        <target>Odstrániť tento hook? Bloky, ktoré sú k nemu priradené, sa v ňom prestanú zobrazovať.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_the_theme">
+        <source>In the theme</source>
+        <target>V motíve</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save">
+        <source>Save</source>
+        <target>Uložiť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hooks_yet_create_one_above">
+        <source>No hooks yet. Create one above, then assign blocks to it.</source>
+        <target>Zatiaľ nie sú žiadne hooky. Vytvorte hook vyššie a potom k nemu priraďte bloky.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_connection_to_the_shop_check">
+        <source>No connection to the shop. Check your network and try again.</source>
+        <target>Žiadne pripojenie k obchodu. Skontrolujte sieť a skúste to znova.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.you_do_not_have_permission_to">
+        <source>You do not have permission to do this, or the page has expired. Reload the page and try again.</source>
+        <target>Na túto operáciu nemáte oprávnenie alebo platnosť stránky vypršala. Obnovte stránku a skúste to znova.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.something_went_wrong_reload_the_page">
+        <source>Something went wrong. Reload the page and try again.</source>
+        <target>Niečo sa pokazilo. Obnovte stránku a skúste to znova.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_it_this_cannot_be_undone">
+        <source>Remove it? This cannot be undone.</source>
+        <target>Odobrať? Túto operáciu nie je možné vrátiť späť.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved_for_shops">
+        <source>Saved for: %shops%</source>
+        <target>Uložené pre: %shops%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_in_the_shop">
+        <source>Blocks in the shop</source>
+        <target>Bloky v obchode</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh_after_cart_changes">
+        <source>Refresh after cart changes</source>
+        <target>Obnovovanie po zmene košíka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_blocks_that_have_refreshing_switched">
+        <source>Reload blocks that have refreshing switched on</source>
+        <target>Znova načítavať bloky so zapnutým obnovovaním</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when_off_no_block_is_reloaded">
+        <source>When off, no block is reloaded after adding to the cart, whatever its own setting.</source>
+        <target>Keď je vypnuté, po pridaní do košíka sa žiadny blok znova nenačíta, bez ohľadu na jeho vlastné nastavenie.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.low_stock_threshold">
+        <source>Low stock threshold</source>
+        <target>Prah nízkej zásoby</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_between_if_low_stock_and">
+        <source>Content between {{#if_low_stock}} and {{/if_low_stock}} shows when the product is in stock, at or below this quantity.</source>
+        <target>Obsah medzi {{#if_low_stock}} a {{/if_low_stock}} sa zobrazí, keď je produkt skladom v množstve rovnom tomuto prahu alebo nižšom.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.custom_css">
+        <source>Custom CSS</source>
+        <target>Vlastné CSS</target>
+      </trans-unit>
+      <trans-unit id="quince.block.styles_for_your_blocks_added_to">
+        <source>Styles for your blocks, added to every page of the shop. It is kept in the shop settings, so module updates do not overwrite it.</source>
+        <target>Štýly vašich blokov pridávané na každú stránku obchodu. Ukladajú sa v nastaveniach obchodu, takže ich aktualizácie modulu neprepíšu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_and_clicks_are_counted_only">
+        <source>Views and clicks are counted only for visitors who agreed to statistics, so the numbers are lower than the real traffic.</source>
+        <target>Zobrazenia a kliknutia sa počítajú len pre návštevníkov, ktorí súhlasili so štatistikami, preto sú čísla nižšie ako skutočná návštevnosť.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from">
+        <source>From</source>
+        <target>Od</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to">
+        <source>To</source>
+        <target>Do</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show">
+        <source>Show</source>
+        <target>Zobraziť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block">
+        <source>Block</source>
+        <target>Blok</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_views_in_this_period">
+        <source>No views in this period.</source>
+        <target>V tomto období nie sú žiadne zobrazenia.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown">
+        <source>Shown</source>
+        <target>Zobrazený</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hidden">
+        <source>Hidden</source>
+        <target>Skrytý</target>
+      </trans-unit>
+      <trans-unit id="quince.block.depends_on_the_visitor">
+        <source>Depends on the visitor</source>
+        <target>Závisí od návštevníka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.matches">
+        <source>Matches</source>
+        <target>Zhoduje sa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.does_not_match">
+        <source>Does not match</source>
+        <target>Nezhoduje sa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_known">
+        <source>Not known</source>
+        <target>Neznáme</target>
+      </trans-unit>
+      <trans-unit id="quince.block.home_page">
+        <source>Home page</source>
+        <target>Domovská stránka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category">
+        <source>Category</source>
+        <target>Kategória</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product">
+        <source>Product</source>
+        <target>Produkt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cart">
+        <source>Cart</source>
+        <target>Košík</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checkout">
+        <source>Checkout</source>
+        <target>Objednávka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cms_page">
+        <source>CMS page</source>
+        <target>Stránka CMS</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_results">
+        <source>Search results</source>
+        <target>Výsledky vyhľadávania</target>
+      </trans-unit>
+      <trans-unit id="quince.block.brand_page">
+        <source>Brand page</source>
+        <target>Stránka značky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.supplier_page">
+        <source>Supplier page</source>
+        <target>Stránka dodávateľa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.other_pages">
+        <source>Other pages</source>
+        <target>Ostatné stránky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_tester">
+        <source>Block tester</source>
+        <target>Tester blokov</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checks_whether_a_block_shows_on">
+        <source>Checks whether a block shows on a given page and why, rule by rule, the same way the shop does. Rules about the signed in customer, the cart or the device cannot be checked here and are marked as not known.</source>
+        <target>Kontroluje, či sa blok zobrazí na danej stránke a prečo, pravidlo po pravidle, rovnako ako obchod. Pravidlá týkajúce sa prihláseného zákazníka, košíka alebo zariadenia tu nie je možné overiť, preto sú označené ako neznáme.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_blocks_or_all_in_the">
+        <source>All blocks (or all in the hook)</source>
+        <target>Všetky bloky (alebo všetky v hooku)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_hook">
+        <source>Any hook</source>
+        <target>Ľubovoľný hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_type">
+        <source>Page type</source>
+        <target>Typ stránky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_the_product_or_category">
+        <source>From the product or category</source>
+        <target>Z produktu alebo kategórie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product_id">
+        <source>Product ID</source>
+        <target>ID produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category_id_listing">
+        <source>Category ID (listing)</source>
+        <target>ID kategórie (výpis)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.date_and_time">
+        <source>Date and time</source>
+        <target>Dátum a čas</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_means_now">
+        <source>Empty means now.</source>
+        <target>Prázdne znamená teraz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.language">
+        <source>Language</source>
+        <target>Jazyk</target>
+      </trans-unit>
+      <trans-unit id="quince.block.visitor">
+        <source>Visitor</source>
+        <target>Návštevník</target>
+      </trans-unit>
+      <trans-unit id="quince.block.country">
+        <source>Country</source>
+        <target>Krajina</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_given">
+        <source>Not given</source>
+        <target>Nezadané</target>
+      </trans-unit>
+      <trans-unit id="quince.block.currency">
+        <source>Currency</source>
+        <target>Mena</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop_default">
+        <source>Shop default</source>
+        <target>Predvolená v obchode</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_phrase">
+        <source>Search phrase</source>
+        <target>Hľadaný výraz</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_address">
+        <source>Page address</source>
+        <target>Adresa stránky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_parameter">
+        <source>UTM parameter</source>
+        <target>Parameter UTM</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_value">
+        <source>UTM value</source>
+        <target>Hodnota UTM</target>
+      </trans-unit>
+      <trans-unit id="quince.block.run_the_test">
+        <source>Run the test</source>
+        <target>Spustiť test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule">
+        <source>Rule</source>
+        <target>Pravidlo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.result">
+        <source>Result</source>
+        <target>Výsledok</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_is_not">
+        <source>No rules: the block is not limited by rules.</source>
+        <target>Žiadne pravidlá: blok nie je obmedzený pravidlami.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_to_test_for_these">
+        <source>No block to test for these settings.</source>
+        <target>Pre tieto nastavenia nie je žiadny blok na otestovanie.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.export">
+        <source>Export</source>
+        <target>Export</target>
+      </trans-unit>
+      <trans-unit id="quince.block.downloads_all_blocks_with_their_content">
+        <source>Downloads all blocks with their content in every shop and language, hooks and rules as a JSON file. Statistics and history are not included.</source>
+        <target>Stiahne ako súbor JSON všetky bloky s obsahom vo všetkých obchodoch a jazykoch, hookmi a pravidlami. Štatistiky a história nie sú zahrnuté.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.download_json">
+        <source>Download JSON</source>
+        <target>Stiahnuť JSON</target>
+      </trans-unit>
+      <trans-unit id="quince.block.import">
+        <source>Import</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="quince.block.adds_blocks_from_a_file_exported">
+        <source>Adds blocks from a file exported here. The whole file is checked first and saved at once: if anything is wrong, nothing changes. Hooks are matched by name and created when missing.</source>
+        <target>Pridá bloky zo súboru, ktorý bol exportovaný tu. Celý súbor sa najprv skontroluje a uloží naraz: ak je niečo zle, nič sa nezmení. Hooky sa priraďujú podľa názvu a ak chýbajú, vytvoria sa.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_file_chosen">
+        <source>No file chosen</source>
+        <target>Nie je vybraný žiadny súbor</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_json_file_from_the_export">
+        <source>A .json file from the export above.</source>
+        <target>Súbor .json z exportu vyššie.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose_a_file">
+        <source>Choose a file</source>
+        <target>Vybrať súbor</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_current_blocks_their_rules_and">
+        <source>All current blocks, their rules and statistics will be deleted first. Continue?</source>
+        <target>Najprv sa odstránia všetky aktuálne bloky, ich pravidlá a štatistiky. Pokračovať?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_all_current_blocks_before_importing">
+        <source>Delete all current blocks before importing</source>
+        <target>Pred importom odstrániť všetky aktuálne bloky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.quince_block">
+        <source>Quince Block</source>
+        <target>Quince Block</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_blocks_with_display_rules_a">
+        <source>Content blocks with display rules, a schedule and A/B tests, shown in hooks of your own.</source>
+        <target>Bloky obsahu s pravidlami zobrazenia, harmonogramom a A/B testami, zobrazované vo vlastných hookoch.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.uninstall_the_module_all_blocks_their">
+        <source>Uninstall the module? All blocks, their rules and statistics will be removed.</source>
+        <target>Odinštalovať modul? Všetky bloky, ich pravidlá a štatistiky budú odstránené.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_stock">
+        <source>In stock</source>
+        <target>Skladom</target>
+      </trans-unit>
+      <trans-unit id="quince.block.out_of_stock">
+        <source>Out of stock</source>
+        <target>Nie je skladom</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.brand_id">
+        <source>Brand ID (brand page)</source>
+        <target>ID značky (stránka značky)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.supplier_id">
+        <source>Supplier ID (supplier page)</source>
+        <target>ID dodávateľa (stránka dodávateľa)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.edit_block">
+        <source>Edit block</source>
+        <target>Úprava bloku</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.statistics">
+        <source>Statistics</source>
+        <target>Štatistiky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.tools">
+        <source>Tools</source>
+        <target>Nástroje</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.settings">
+        <source>Settings</source>
+        <target>Nastavenia</target>
+      </trans-unit>
+
+      <trans-unit id="quince.block.ph.group_shop">
+        <source>Shop and customer</source>
+        <target>Obchod a zákazník</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.shop_name">
+        <source>Shop name</source>
+        <target>Názov obchodu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.customer_name">
+        <source>Customer first name (signed in only)</source>
+        <target>Krstné meno zákazníka (len prihláseného)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_name">
+        <source>Product name</source>
+        <target>Názov produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.reference">
+        <source>Reference</source>
+        <target>Katalógové číslo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.ean13">
+        <source>EAN-13</source>
+        <target>EAN-13</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.brand">
+        <source>Brand</source>
+        <target>Značka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_name">
+        <source>Default category name</source>
+        <target>Názov predvolenej kategórie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_description">
+        <source>Default category description (plain text)</source>
+        <target>Popis predvolenej kategórie (len text)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_url">
+        <source>Product address</source>
+        <target>Adresa produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.add_to_cart_url">
+        <source>Add to cart address</source>
+        <target>Adresa pridania do košíka</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price">
+        <source>Price tax incl.</source>
+        <target>Cena s DPH</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price_without_tax">
+        <source>Price tax excl.</source>
+        <target>Cena bez DPH</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_status">
+        <source>Stock status</source>
+        <target>Dostupnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_quantity">
+        <source>Stock quantity</source>
+        <target>Počet kusov na sklade</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.weight">
+        <source>Weight</source>
+        <target>Hmotnosť</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total">
+        <source>Cart total without shipping</source>
+        <target>Hodnota košíka bez dopravy</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total_with_shipping">
+        <source>Cart total with shipping</source>
+        <target>Hodnota košíka s dopravou</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_products_count">
+        <source>Number of products in cart</source>
+        <target>Počet produktov v košíku</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_free_shipping">
+        <source>Free shipping</source>
+        <target>Doprava zadarmo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_threshold">
+        <source>Free shipping threshold</source>
+        <target>Hranica pre dopravu zadarmo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining">
+        <source>Amount missing to free shipping</source>
+        <target>Suma chýbajúca do dopravy zadarmo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining_raw">
+        <source>Amount missing to free shipping, as a number</source>
+        <target>Suma chýbajúca do dopravy zadarmo, len číslo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_progress">
+        <source>Progress to free shipping in percent</source>
+        <target>Postup k doprave zadarmo v percentách</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_achieved">
+        <source>Free shipping reached (1 or 0)</source>
+        <target>Doprava zadarmo dosiahnutá (1 alebo 0)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_conditions">
+        <source>Conditions</source>
+        <target>Podmienky</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_not_achieved">
+        <source>Shown until free shipping is reached</source>
+        <target>Zobrazí sa, kým košík nedosiahne dopravu zadarmo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_achieved">
+        <source>Shown when free shipping is reached</source>
+        <target>Zobrazí sa, keď košík dosiahne dopravu zadarmo</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_in_stock">
+        <source>Shown when the product is in stock</source>
+        <target>Zobrazí sa, keď je produkt skladom</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_out_of_stock">
+        <source>Shown when the product is out of stock</source>
+        <target>Zobrazí sa, keď produkt nie je skladom</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_low_stock">
+        <source>Shown when the product stock is low</source>
+        <target>Zobrazí sa, keď zostáva málo kusov produktu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_on_sale">
+        <source>Shown when the product has a discount</source>
+        <target>Zobrazí sa, keď má produkt zľavu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_has_manufacturer">
+        <source>Shown when the product has a brand</source>
+        <target>Zobrazí sa, keď má produkt značku</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_new_product">
+        <source>Shown when the product is new</source>
+        <target>Zobrazí sa, keď je produkt novinkou</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_empty">
+        <source>Shown when the cart is empty</source>
+        <target>Zobrazí sa, keď je košík prázdny</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_not_empty">
+        <source>Shown when the cart is not empty</source>
+        <target>Zobrazí sa, keď košík nie je prázdny</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_logged_in">
+        <source>Shown to signed in customers</source>
+        <target>Zobrazí sa prihláseným zákazníkom</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_guest">
+        <source>Shown to visitors who are not signed in</source>
+        <target>Zobrazí sa neprihláseným návštevníkom</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_catalogue">
+        <source>Catalogue</source>
+        <target>Katalóg</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_count">
+        <source>Number of active products matching the brand, category (with subcategories) and feature value. Leave out what you do not need. "words" adds the word in the right form: one|few|many or one|many</source>
+        <target>Počet aktívnych produktov danej značky, z kategórie (vrátane podkategórií) a s hodnotou vlastnosti. Parametre, ktoré nepotrebujete, vynechajte. „words“ pridá slovo v tvare zodpovedajúcom počtu: jeden|niekoľko|veľa (napr. nástroj|nástroje|nástrojov) alebo jeden|veľa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_url">
+        <source>Address of the category, or of the brand page, with the feature value selected in the filters</source>
+        <target>Adresa kategórie alebo stránky značky s hodnotou vlastnosti vybranou vo filtroch</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

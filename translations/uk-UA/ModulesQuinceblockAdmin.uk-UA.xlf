@@ -1,0 +1,1154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="uk-UA" datatype="plaintext" original="ModulesQuinceblockAdmin">
+    <body>
+
+      <trans-unit id="quince.block.rules">
+        <source>Rules</source>
+        <target>Правила</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_rules_decide_where_the_block">
+        <source>Include rules decide where the block shows, exclude rules hide it. With no include rule the block shows everywhere its hooks are.</source>
+        <target>Правила включення визначають, де показується блок, а правила виключення його приховують. Без правила включення блок показується всюди, де є його хуки.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.add_rule">
+        <source>Add rule</source>
+        <target>Додати правило</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_shows_on">
+        <source>No rules. The block shows on every page where its hooks are.</source>
+        <target>Немає правил. Блок показується на кожній сторінці, де є його хуки.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude">
+        <source>Exclude</source>
+        <target>Виключити</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include">
+        <source>Include</source>
+        <target>Включити</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit">
+        <source>Edit</source>
+        <target>Редагувати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete">
+        <source>Delete</source>
+        <target>Видалити</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit_rule">
+        <source>Edit rule</source>
+        <target>Редагувати правило</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_rule">
+        <source>New rule</source>
+        <target>Нове правило</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_type">
+        <source>Rule type</source>
+        <target>Тип правила</target>
+      </trans-unit>
+      <trans-unit id="quince.block.effect">
+        <source>Effect</source>
+        <target>Дія</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_show_when_it_matches">
+        <source>Include: show when it matches</source>
+        <target>Включити: показати, коли відповідає</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude_hide_when_it_matches">
+        <source>Exclude: hide when it matches</source>
+        <target>Виключити: приховати, коли відповідає</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove">
+        <source>Remove</source>
+        <target>Прибрати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cancel">
+        <source>Cancel</source>
+        <target>Скасувати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_rule">
+        <source>Save rule</source>
+        <target>Зберегти правило</target>
+      </trans-unit>
+      <trans-unit id="quince.block.last_saved_date">
+        <source>Last saved: %date%</source>
+        <target>Останнє збереження: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.back_to_the_list">
+        <source>Back to the list</source>
+        <target>Повернутися до списку</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_changes">
+        <source>Save changes</source>
+        <target>Зберегти зміни</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_block">
+        <source>Create block</source>
+        <target>Створити блок</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_this_rule">
+        <source>Remove this rule?</source>
+        <target>Прибрати це правило?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_to_search">
+        <source>Type to search...</source>
+        <target>Введіть для пошуку...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nothing_found">
+        <source>Nothing found.</source>
+        <target>Нічого не знайдено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose">
+        <source>(choose)</source>
+        <target>(виберіть)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any">
+        <source>(any)</source>
+        <target>(будь-яке)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_a_word_and_press_enter">
+        <source>Type a word and press Enter</source>
+        <target>Введіть слово і натисніть Enter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.title">
+        <source>Title</source>
+        <target>Назва</target>
+      </trans-unit>
+      <trans-unit id="quince.block.seen_only_in_the_back_office">
+        <source>Seen only in the back office</source>
+        <target>Видно лише в панелі адміністратора</target>
+      </trans-unit>
+      <trans-unit id="quince.block.helps_you_find_the_block_in">
+        <source>Helps you find the block in this panel. Visitors do not see it.</source>
+        <target>Допомагає знайти блок у цій панелі. Відвідувачі його не бачать.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_shop">
+        <source>Shown in the shop</source>
+        <target>Показується в магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content">
+        <source>Content</source>
+        <target>Вміст</target>
+      </trans-unit>
+      <trans-unit id="quince.block.display">
+        <source>Display</source>
+        <target>Відображення</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test">
+        <source>A/B test</source>
+        <target>A/B-тест</target>
+      </trans-unit>
+      <trans-unit id="quince.block.history">
+        <source>History</source>
+        <target>Історія</target>
+      </trans-unit>
+      <trans-unit id="quince.block.html_of_the_block_separately_for">
+        <source>HTML of the block, separately for each shop and language.</source>
+        <target>HTML-код блоку, окремо для кожного магазину та мови.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop">
+        <source>Shop</source>
+        <target>Магазин</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_content">
+        <source>no content</source>
+        <target>немає вмісту</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_hooks_the_block">
+        <source>Shown in the hooks the block is assigned to. Placeholders below are replaced with shop data.</source>
+        <target>Показується в хуках, до яких призначено блок. Позначки нижче замінюються даними магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content">
+        <source>Variant B content</source>
+        <target>Вміст варіанта B</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_to_half_of_the_visitors">
+        <source>Shown to half of the visitors while the A/B test is on.</source>
+        <target>Його бачить половина відвідувачів, поки A/B-тест увімкнено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_in_the_page_head">
+        <source>Code in the page head</source>
+        <target>Код у заголовку сторінки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_to_head_on_pages_where">
+        <source>Added to &lt;head&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Додається до &lt;head&gt; на сторінках, де блок відповідає своїм правилам і розкладу.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_before_the_end_of_the">
+        <source>Code before the end of the page</source>
+        <target>Код перед кінцем сторінки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_before_body_on_pages_where">
+        <source>Added before &lt;/body&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Додається перед &lt;/body&gt; на сторінках, де блок відповідає своїм правилам і розкладу.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.placeholders">
+        <source>Placeholders</source>
+        <target>Позначки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.click_a_placeholder_to_insert_it">
+        <source>Click a placeholder to insert it where the cursor is in the last field you used.</source>
+        <target>Натисніть позначку, щоб вставити її в місце курсора в останньому використаному полі.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where">
+        <source>Where</source>
+        <target>Де</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks_put_the_block_in_a">
+        <source>Hooks put the block in a place on the page. Several blocks in one hook are shown by position, lowest first.</source>
+        <target>Хуки розміщують блок у певному місці сторінки. Кілька блоків в одному хуку показуються за позицією, починаючи з найнижчої.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks">
+        <source>Hooks</source>
+        <target>Хуки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.selected">
+        <source>selected</source>
+        <target>вибрано</target>
+      </trans-unit>
+      <trans-unit id="quince.block.none">
+        <source>None</source>
+        <target>Немає</target>
+      </trans-unit>
+      <trans-unit id="quince.block.off">
+        <source>off</source>
+        <target>вимкнено</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook_exists_yet">
+        <source>No hook exists yet.</source>
+        <target>Ще немає жодного хука.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_hook">
+        <source>Create a hook</source>
+        <target>Створити хук</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shops">
+        <source>Shops</source>
+        <target>Магазини</target>
+      </trans-unit>
+      <trans-unit id="quince.block.also_shown_in_count_shops_outside">
+        <source>Also shown in %count% shops outside the current shop context. Switch the context to change them.</source>
+        <target>Показується також у магазинах поза поточним контекстом (%count%). Перемкніть контекст, щоб їх змінити.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.position">
+        <source>Position</source>
+        <target>Позиція</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when">
+        <source>When</source>
+        <target>Коли</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_fields_mean_no_limit_times">
+        <source>Empty fields mean no limit. Times follow the shop time zone.</source>
+        <target>Порожнє поле означає відсутність обмеження. Час рахується за часовим поясом магазину.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_date">
+        <source>From date</source>
+        <target>Дата від</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_date">
+        <source>To date</source>
+        <target>Дата до</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_hour">
+        <source>From hour</source>
+        <target>Година від</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_hour">
+        <source>To hour</source>
+        <target>Година до</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_end_hour_earlier_than_the">
+        <source>An end hour earlier than the start hour runs past midnight.</source>
+        <target>Година завершення, раніша за годину початку, означає проміжок через північ.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.days_of_the_week">
+        <source>Days of the week</source>
+        <target>Дні тижня</target>
+      </trans-unit>
+      <trans-unit id="quince.block.mon">
+        <source>Mon</source>
+        <target>Пн</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tue">
+        <source>Tue</source>
+        <target>Вт</target>
+      </trans-unit>
+      <trans-unit id="quince.block.wed">
+        <source>Wed</source>
+        <target>Ср</target>
+      </trans-unit>
+      <trans-unit id="quince.block.thu">
+        <source>Thu</source>
+        <target>Чт</target>
+      </trans-unit>
+      <trans-unit id="quince.block.fri">
+        <source>Fri</source>
+        <target>Пт</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sat">
+        <source>Sat</source>
+        <target>Сб</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sun">
+        <source>Sun</source>
+        <target>Нд</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_day_selected_means_every_day">
+        <source>No day selected means every day.</source>
+        <target>Якщо не вибрано жодного дня, це означає кожен день.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rules_and_loading">
+        <source>Rules and loading</source>
+        <target>Правила і завантаження</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_the_block_when">
+        <source>Show the block when</source>
+        <target>Показувати блок, коли</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_include_rules_match">
+        <source>All include rules match</source>
+        <target>Відповідають усі правила включення</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_include_rule_matches">
+        <source>Any include rule matches</source>
+        <target>Відповідає будь-яке правило включення</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_exclude_rule_that_matches_always">
+        <source>An exclude rule that matches always hides the block.</source>
+        <target>Правило виключення, яке відповідає, завжди приховує блок.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh">
+        <source>Refresh</source>
+        <target>Оновлення</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_when_the_cart_changes">
+        <source>Reload when the cart changes</source>
+        <target>Перезавантажувати після зміни кошика</target>
+      </trans-unit>
+      <trans-unit id="quince.block.for_blocks_that_show_cart_values">
+        <source>For blocks that show cart values, such as the amount missing to free shipping.</source>
+        <target>Для блоків, що показують дані кошика, наприклад суму, якої бракує до безкоштовної доставки.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.lazy_loading">
+        <source>Lazy loading</source>
+        <target>Відкладене завантаження</target>
+      </trans-unit>
+      <trans-unit id="quince.block.load_when_it_scrolls_into_view">
+        <source>Load when it scrolls into view</source>
+        <target>Завантажувати, коли блок з'являється на екрані</target>
+      </trans-unit>
+      <trans-unit id="quince.block.speeds_up_the_page_for_blocks">
+        <source>Speeds up the page for blocks far below the fold.</source>
+        <target>Пришвидшує сторінку, коли блок розташований далеко нижче першого екрана.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.half_of_the_visitors_see_the">
+        <source>Half of the visitors see the content, the other half the variant B content. Views and clicks are counted only with the visitor's consent to statistics.</source>
+        <target>Половина відвідувачів бачить вміст, а друга половина — вміст варіанта B. Перегляди та кліки рахуються лише за згоди відвідувача на статистику.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.test">
+        <source>Test</source>
+        <target>Test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test_on">
+        <source>A/B test on</source>
+        <target>A/B-тест увімкнено</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content_is_set_in">
+        <source>Variant B content is set in the Content section.</source>
+        <target>Вміст варіанта B задається в розділі «Вміст».</target>
+      </trans-unit>
+      <trans-unit id="quince.block.winner">
+        <source>Winner</source>
+        <target>Переможець</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_only_the_better_variant_once">
+        <source>Show only the better variant once the test is decided</source>
+        <target>Після визначення результату тесту показувати лише кращий варіант</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_before_deciding">
+        <source>Views before deciding</source>
+        <target>Перегляди до визначення результату</target>
+      </trans-unit>
+      <trans-unit id="quince.block.per_variant_at_least_100">
+        <source>Per variant, at least 100.</source>
+        <target>На варіант, щонайменше 100.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_in_the_shop">
+        <source>Preview in the shop</source>
+        <target>Попередній перегляд у магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_private_link_that_shows_the">
+        <source>A private link that shows the saved block even when it is switched off, outside its schedule or hidden by its rules. Anyone with the link can open it.</source>
+        <target>Приватне посилання, яке показує збережений блок, навіть коли він вимкнений, поза розкладом або прихований правилами. Його може відкрити будь-хто, хто має посилання.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_link">
+        <source>Preview link</source>
+        <target>Посилання для попереднього перегляду</target>
+      </trans-unit>
+      <trans-unit id="quince.block.open">
+        <source>Open</source>
+        <target>Відкрити</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_current_link_will_stop_working">
+        <source>The current link will stop working. Continue?</source>
+        <target>Поточне посилання перестане працювати. Продовжити?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_link">
+        <source>New link</source>
+        <target>Нове посилання</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_preview_link">
+        <source>Create a preview link</source>
+        <target>Створити посилання для попереднього перегляду</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results">
+        <source>Results</source>
+        <target>Результати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_days_shops_of_the_current">
+        <source>All days, shops of the current context.</source>
+        <target>Усі дні, магазини поточного контексту.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_views_and_clicks_of">
+        <source>Clear the views and clicks of this block and start counting again?</source>
+        <target>Обнулити перегляди та кліки цього блоку і почати рахувати знову?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reset_the_test">
+        <source>Reset the test</source>
+        <target>Скинути тест</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant">
+        <source>Variant</source>
+        <target>Варіант</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views">
+        <source>Views</source>
+        <target>Перегляди</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clicks">
+        <source>Clicks</source>
+        <target>Кліки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ctr">
+        <source>CTR</source>
+        <target>CTR</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_content">
+        <source>A (content)</source>
+        <target>A (вміст)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.b_variant_b_content">
+        <source>B (variant B content)</source>
+        <target>B (вміст варіанта B)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results_appear_here_after_the_block">
+        <source>Results appear here after the block is saved.</source>
+        <target>Результати з'являться тут після збереження блоку.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_the_block_first_then_add">
+        <source>Save the block first, then add its rules.</source>
+        <target>Спочатку збережіть блок, потім додайте його правила.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_types_are_not_available_check">
+        <source>Rule types are not available. Check that the module files are complete.</source>
+        <target>Типи правил недоступні. Перевірте, чи файли модуля повні.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_block_is_saved_here_before">
+        <source>The block is saved here before every change, with its content, display settings and rules. The last %count% versions are kept.</source>
+        <target>Перед кожною зміною блок зберігається тут разом із вмістом, налаштуваннями відображення та правилами. Кількість збережених версій: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved">
+        <source>Saved</source>
+        <target>Збережено</target>
+      </trans-unit>
+      <trans-unit id="quince.block.employee">
+        <source>Employee</source>
+        <target>Працівник</target>
+      </trans-unit>
+      <trans-unit id="quince.block.untitled_block">
+        <source>Untitled block</source>
+        <target>Блок без назви</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore_this_version_the_current_state">
+        <source>Restore this version? The current state is saved to the history first.</source>
+        <target>Відновити цю версію? Поточний стан спочатку буде збережено в історії.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore">
+        <source>Restore</source>
+        <target>Відновити</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_earlier_versions_yet_the_first">
+        <source>No earlier versions yet. The first one appears after the next change.</source>
+        <target>Ще немає попередніх версій. Перша з'явиться після наступної зміни.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_block">
+        <source>New block</source>
+        <target>Новий блок</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_by_title_or_id">
+        <source>Search by title or ID...</source>
+        <target>Пошук за назвою або ID...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_statuses">
+        <source>All statuses</source>
+        <target>Усі статуси</target>
+      </trans-unit>
+      <trans-unit id="quince.block.active">
+        <source>Active</source>
+        <target>Активний</target>
+      </trans-unit>
+      <trans-unit id="quince.block.inactive">
+        <source>Inactive</source>
+        <target>Неактивний</target>
+      </trans-unit>
+      <trans-unit id="quince.block.filter">
+        <source>Filter</source>
+        <target>Фільтрувати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear">
+        <source>Clear</source>
+        <target>Очистити</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_on">
+        <source>Turn on</source>
+        <target>Увімкнути</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_off">
+        <source>Turn off</source>
+        <target>Вимкнути</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_the_selected_blocks_with_their">
+        <source>Delete the selected blocks with their rules and statistics?</source>
+        <target>Видалити вибрані блоки разом з їхніми правилами та статистикою?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_selected">
+        <source>Delete selected</source>
+        <target>Видалити вибрані</target>
+      </trans-unit>
+      <trans-unit id="quince.block.select_all_rows_on_this_page">
+        <source>Select all rows on this page</source>
+        <target>Вибрати всі рядки на цій сторінці</target>
+      </trans-unit>
+      <trans-unit id="quince.block.id">
+        <source>ID</source>
+        <target>ID</target>
+      </trans-unit>
+      <trans-unit id="quince.block.schedule">
+        <source>Schedule</source>
+        <target>Розклад</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_rule_matches">
+        <source>Any rule matches</source>
+        <target>Відповідає будь-яке правило</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_rules_match">
+        <source>All rules match</source>
+        <target>Відповідають усі правила</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook">
+        <source>No hook</source>
+        <target>Без хука</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_shop">
+        <source>No shop</source>
+        <target>Без магазину</target>
+      </trans-unit>
+      <trans-unit id="quince.block.always">
+        <source>Always</source>
+        <target>Завжди</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_switched_on">
+        <source>Block switched on</source>
+        <target>Блок увімкнено</target>
+      </trans-unit>
+      <trans-unit id="quince.block.duplicate">
+        <source>Duplicate</source>
+        <target>Дублювати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_block_with_its_rules">
+        <source>Delete this block with its rules and statistics?</source>
+        <target>Видалити цей блок разом з його правилами та статистикою?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_matches_the_filter">
+        <source>No block matches the filter.</source>
+        <target>Жоден блок не відповідає фільтру.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_blocks_yet_create_the_first">
+        <source>No blocks yet. Create the first one and assign it to a hook.</source>
+        <target>Ще немає блоків. Створіть перший і призначте його до хука.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_filter">
+        <source>Clear the filter</source>
+        <target>Очистити фільтр</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_the_first_block">
+        <source>Create the first block</source>
+        <target>Створити перший блок</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_page_of_pages_total_blocks">
+        <source>Page %page% of %pages%, %total% blocks</source>
+        <target>Сторінка %page% з %pages%, блоків: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.total_blocks">
+        <source>%total% blocks</source>
+        <target>Блоків: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_hook">
+        <source>New hook</source>
+        <target>Новий хук</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_hook_is_a_place_in">
+        <source>A hook is a place in the theme. After creating it, put the code shown below in the theme template where the blocks should appear.</source>
+        <target>Хук — це місце в темі. Після його створення вставте наведений нижче код у шаблон теми там, де мають з'являтися блоки.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.name">
+        <source>Name</source>
+        <target>Назва</target>
+      </trans-unit>
+      <trans-unit id="quince.block.homebanner">
+        <source>HomeBanner</source>
+        <target>HomeBanner</target>
+      </trans-unit>
+      <trans-unit id="quince.block.letters_digits_and_underscores">
+        <source>Letters, digits and underscores.</source>
+        <target>Літери, цифри та підкреслення.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.description">
+        <source>Description</source>
+        <target>Опис</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where_the_hook_is_in_the">
+        <source>Where the hook is in the theme</source>
+        <target>Де хук розташований у темі</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_are_shown_in_it">
+        <source>Blocks are shown in it</source>
+        <target>У ньому показуються блоки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_hook">
+        <source>Create hook</source>
+        <target>Створити хук</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks">
+        <source>Blocks</source>
+        <target>Блоки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_hook_blocks_assigned_to">
+        <source>Delete this hook? Blocks assigned to it stop showing there.</source>
+        <target>Видалити цей хук? Призначені до нього блоки перестануть у ньому показуватися.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_the_theme">
+        <source>In the theme</source>
+        <target>У темі</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save">
+        <source>Save</source>
+        <target>Зберегти</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hooks_yet_create_one_above">
+        <source>No hooks yet. Create one above, then assign blocks to it.</source>
+        <target>Ще немає хуків. Створіть хук вище, а потім призначте до нього блоки.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_connection_to_the_shop_check">
+        <source>No connection to the shop. Check your network and try again.</source>
+        <target>Немає з'єднання з магазином. Перевірте мережу і спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.you_do_not_have_permission_to">
+        <source>You do not have permission to do this, or the page has expired. Reload the page and try again.</source>
+        <target>У вас немає дозволу на цю дію, або сторінка застаріла. Перезавантажте сторінку і спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.something_went_wrong_reload_the_page">
+        <source>Something went wrong. Reload the page and try again.</source>
+        <target>Щось пішло не так. Перезавантажте сторінку і спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_it_this_cannot_be_undone">
+        <source>Remove it? This cannot be undone.</source>
+        <target>Прибрати? Цю дію не можна скасувати.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved_for_shops">
+        <source>Saved for: %shops%</source>
+        <target>Збережено для: %shops%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_in_the_shop">
+        <source>Blocks in the shop</source>
+        <target>Блоки в магазині</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh_after_cart_changes">
+        <source>Refresh after cart changes</source>
+        <target>Оновлення після зміни кошика</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_blocks_that_have_refreshing_switched">
+        <source>Reload blocks that have refreshing switched on</source>
+        <target>Перезавантажувати блоки з увімкненим оновленням</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when_off_no_block_is_reloaded">
+        <source>When off, no block is reloaded after adding to the cart, whatever its own setting.</source>
+        <target>Якщо вимкнено, жоден блок не перезавантажується після додавання до кошика, незалежно від його власного налаштування.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.low_stock_threshold">
+        <source>Low stock threshold</source>
+        <target>Поріг низького залишку</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_between_if_low_stock_and">
+        <source>Content between {{#if_low_stock}} and {{/if_low_stock}} shows when the product is in stock, at or below this quantity.</source>
+        <target>Вміст між {{#if_low_stock}} і {{/if_low_stock}} показується, коли товар є в наявності в кількості, що дорівнює цьому порогу або менша за нього.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.custom_css">
+        <source>Custom CSS</source>
+        <target>Власний CSS</target>
+      </trans-unit>
+      <trans-unit id="quince.block.styles_for_your_blocks_added_to">
+        <source>Styles for your blocks, added to every page of the shop. It is kept in the shop settings, so module updates do not overwrite it.</source>
+        <target>Стилі для ваших блоків, що додаються на кожну сторінку магазину. Вони зберігаються в налаштуваннях магазину, тому оновлення модуля їх не перезаписують.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_and_clicks_are_counted_only">
+        <source>Views and clicks are counted only for visitors who agreed to statistics, so the numbers are lower than the real traffic.</source>
+        <target>Перегляди та кліки рахуються лише для відвідувачів, які погодилися на статистику, тому цифри нижчі за реальний трафік.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from">
+        <source>From</source>
+        <target>Від</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to">
+        <source>To</source>
+        <target>До</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show">
+        <source>Show</source>
+        <target>Показати</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block">
+        <source>Block</source>
+        <target>Блок</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_views_in_this_period">
+        <source>No views in this period.</source>
+        <target>Немає переглядів за цей період.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown">
+        <source>Shown</source>
+        <target>Показано</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hidden">
+        <source>Hidden</source>
+        <target>Приховано</target>
+      </trans-unit>
+      <trans-unit id="quince.block.depends_on_the_visitor">
+        <source>Depends on the visitor</source>
+        <target>Залежить від відвідувача</target>
+      </trans-unit>
+      <trans-unit id="quince.block.matches">
+        <source>Matches</source>
+        <target>Відповідає</target>
+      </trans-unit>
+      <trans-unit id="quince.block.does_not_match">
+        <source>Does not match</source>
+        <target>Не відповідає</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_known">
+        <source>Not known</source>
+        <target>Невідомо</target>
+      </trans-unit>
+      <trans-unit id="quince.block.home_page">
+        <source>Home page</source>
+        <target>Головна сторінка</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category">
+        <source>Category</source>
+        <target>Категорія</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product">
+        <source>Product</source>
+        <target>Товар</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cart">
+        <source>Cart</source>
+        <target>Кошик</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checkout">
+        <source>Checkout</source>
+        <target>Оформлення замовлення</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cms_page">
+        <source>CMS page</source>
+        <target>Сторінка CMS</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_results">
+        <source>Search results</source>
+        <target>Результати пошуку</target>
+      </trans-unit>
+      <trans-unit id="quince.block.brand_page">
+        <source>Brand page</source>
+        <target>Сторінка бренду</target>
+      </trans-unit>
+      <trans-unit id="quince.block.supplier_page">
+        <source>Supplier page</source>
+        <target>Сторінка постачальника</target>
+      </trans-unit>
+      <trans-unit id="quince.block.other_pages">
+        <source>Other pages</source>
+        <target>Інші сторінки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_tester">
+        <source>Block tester</source>
+        <target>Тестер блоків</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checks_whether_a_block_shows_on">
+        <source>Checks whether a block shows on a given page and why, rule by rule, the same way the shop does. Rules about the signed in customer, the cart or the device cannot be checked here and are marked as not known.</source>
+        <target>Перевіряє, чи показується блок на заданій сторінці і чому, правило за правилом, так само як магазин. Правила щодо клієнта, який увійшов, кошика або пристрою тут перевірити не можна, тому вони позначені як невідомі.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_blocks_or_all_in_the">
+        <source>All blocks (or all in the hook)</source>
+        <target>Усі блоки (або всі в хуку)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_hook">
+        <source>Any hook</source>
+        <target>Будь-який хук</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_type">
+        <source>Page type</source>
+        <target>Тип сторінки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_the_product_or_category">
+        <source>From the product or category</source>
+        <target>З товару або категорії</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product_id">
+        <source>Product ID</source>
+        <target>ID товару</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category_id_listing">
+        <source>Category ID (listing)</source>
+        <target>ID категорії (список товарів)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.date_and_time">
+        <source>Date and time</source>
+        <target>Дата і час</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_means_now">
+        <source>Empty means now.</source>
+        <target>Порожнє означає зараз.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.language">
+        <source>Language</source>
+        <target>Мова</target>
+      </trans-unit>
+      <trans-unit id="quince.block.visitor">
+        <source>Visitor</source>
+        <target>Відвідувач</target>
+      </trans-unit>
+      <trans-unit id="quince.block.country">
+        <source>Country</source>
+        <target>Країна</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_given">
+        <source>Not given</source>
+        <target>Не вказано</target>
+      </trans-unit>
+      <trans-unit id="quince.block.currency">
+        <source>Currency</source>
+        <target>Валюта</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop_default">
+        <source>Shop default</source>
+        <target>Типова для магазину</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_phrase">
+        <source>Search phrase</source>
+        <target>Пошукова фраза</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_address">
+        <source>Page address</source>
+        <target>Адреса сторінки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_parameter">
+        <source>UTM parameter</source>
+        <target>Параметр UTM</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_value">
+        <source>UTM value</source>
+        <target>Значення UTM</target>
+      </trans-unit>
+      <trans-unit id="quince.block.run_the_test">
+        <source>Run the test</source>
+        <target>Запустити тест</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule">
+        <source>Rule</source>
+        <target>Правило</target>
+      </trans-unit>
+      <trans-unit id="quince.block.result">
+        <source>Result</source>
+        <target>Результат</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_is_not">
+        <source>No rules: the block is not limited by rules.</source>
+        <target>Немає правил: блок не обмежений правилами.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_to_test_for_these">
+        <source>No block to test for these settings.</source>
+        <target>Немає блоків для перевірки з цими налаштуваннями.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.export">
+        <source>Export</source>
+        <target>Експорт</target>
+      </trans-unit>
+      <trans-unit id="quince.block.downloads_all_blocks_with_their_content">
+        <source>Downloads all blocks with their content in every shop and language, hooks and rules as a JSON file. Statistics and history are not included.</source>
+        <target>Завантажує у вигляді файлу JSON усі блоки з вмістом у всіх магазинах і мовах, хуками та правилами. Статистика та історія не включаються.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.download_json">
+        <source>Download JSON</source>
+        <target>Завантажити JSON</target>
+      </trans-unit>
+      <trans-unit id="quince.block.import">
+        <source>Import</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="quince.block.adds_blocks_from_a_file_exported">
+        <source>Adds blocks from a file exported here. The whole file is checked first and saved at once: if anything is wrong, nothing changes. Hooks are matched by name and created when missing.</source>
+        <target>Додає блоки з файлу, експортованого тут. Увесь файл спочатку перевіряється і зберігається за один раз: якщо щось не так, нічого не змінюється. Хуки зіставляються за назвою і створюються, якщо їх бракує.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_file_chosen">
+        <source>No file chosen</source>
+        <target>Файл не вибрано</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_json_file_from_the_export">
+        <source>A .json file from the export above.</source>
+        <target>Файл .json з експорту вище.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose_a_file">
+        <source>Choose a file</source>
+        <target>Вибрати файл</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_current_blocks_their_rules_and">
+        <source>All current blocks, their rules and statistics will be deleted first. Continue?</source>
+        <target>Спочатку буде видалено всі поточні блоки, їхні правила та статистику. Продовжити?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_all_current_blocks_before_importing">
+        <source>Delete all current blocks before importing</source>
+        <target>Видалити всі поточні блоки перед імпортом</target>
+      </trans-unit>
+      <trans-unit id="quince.block.quince_block">
+        <source>Quince Block</source>
+        <target>Quince Block</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_blocks_with_display_rules_a">
+        <source>Content blocks with display rules, a schedule and A/B tests, shown in hooks of your own.</source>
+        <target>Блоки вмісту з правилами відображення, розкладом і A/B-тестами, що показуються у ваших власних хуках.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.uninstall_the_module_all_blocks_their">
+        <source>Uninstall the module? All blocks, their rules and statistics will be removed.</source>
+        <target>Видалити модуль? Усі блоки, їхні правила та статистику буде видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_stock">
+        <source>In stock</source>
+        <target>В наявності</target>
+      </trans-unit>
+      <trans-unit id="quince.block.out_of_stock">
+        <source>Out of stock</source>
+        <target>Немає в наявності</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.brand_id">
+        <source>Brand ID (brand page)</source>
+        <target>ID бренду (сторінка бренду)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.supplier_id">
+        <source>Supplier ID (supplier page)</source>
+        <target>ID постачальника (сторінка постачальника)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.edit_block">
+        <source>Edit block</source>
+        <target>Редагування блоку</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.statistics">
+        <source>Statistics</source>
+        <target>Статистика</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.tools">
+        <source>Tools</source>
+        <target>Інструменти</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.settings">
+        <source>Settings</source>
+        <target>Налаштування</target>
+      </trans-unit>
+
+      <trans-unit id="quince.block.ph.group_shop">
+        <source>Shop and customer</source>
+        <target>Магазин і клієнт</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.shop_name">
+        <source>Shop name</source>
+        <target>Назва магазину</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.customer_name">
+        <source>Customer first name (signed in only)</source>
+        <target>Ім'я клієнта (лише того, хто увійшов)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_name">
+        <source>Product name</source>
+        <target>Назва товару</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.reference">
+        <source>Reference</source>
+        <target>Артикул</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.ean13">
+        <source>EAN-13</source>
+        <target>EAN-13</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.brand">
+        <source>Brand</source>
+        <target>Бренд</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_name">
+        <source>Default category name</source>
+        <target>Назва основної категорії</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_description">
+        <source>Default category description (plain text)</source>
+        <target>Опис основної категорії (лише текст)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_url">
+        <source>Product address</source>
+        <target>Адреса товару</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.add_to_cart_url">
+        <source>Add to cart address</source>
+        <target>Адреса додавання до кошика</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price">
+        <source>Price tax incl.</source>
+        <target>Ціна з ПДВ</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price_without_tax">
+        <source>Price tax excl.</source>
+        <target>Ціна без ПДВ</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_status">
+        <source>Stock status</source>
+        <target>Наявність</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_quantity">
+        <source>Stock quantity</source>
+        <target>Кількість на складі</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.weight">
+        <source>Weight</source>
+        <target>Вага</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total">
+        <source>Cart total without shipping</source>
+        <target>Сума кошика без доставки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total_with_shipping">
+        <source>Cart total with shipping</source>
+        <target>Сума кошика з доставкою</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_products_count">
+        <source>Number of products in cart</source>
+        <target>Кількість товарів у кошику</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_free_shipping">
+        <source>Free shipping</source>
+        <target>Безкоштовна доставка</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_threshold">
+        <source>Free shipping threshold</source>
+        <target>Поріг безкоштовної доставки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining">
+        <source>Amount missing to free shipping</source>
+        <target>Сума, якої бракує до безкоштовної доставки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining_raw">
+        <source>Amount missing to free shipping, as a number</source>
+        <target>Сума, якої бракує до безкоштовної доставки, лише число</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_progress">
+        <source>Progress to free shipping in percent</source>
+        <target>Прогрес до безкоштовної доставки у відсотках</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_achieved">
+        <source>Free shipping reached (1 or 0)</source>
+        <target>Безкоштовну доставку досягнуто (1 або 0)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_conditions">
+        <source>Conditions</source>
+        <target>Умови</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_not_achieved">
+        <source>Shown until free shipping is reached</source>
+        <target>Показується, доки кошик не досягне безкоштовної доставки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_achieved">
+        <source>Shown when free shipping is reached</source>
+        <target>Показується, коли кошик досягне безкоштовної доставки</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_in_stock">
+        <source>Shown when the product is in stock</source>
+        <target>Показується, коли товар є в наявності</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_out_of_stock">
+        <source>Shown when the product is out of stock</source>
+        <target>Показується, коли товару немає в наявності</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_low_stock">
+        <source>Shown when the product stock is low</source>
+        <target>Показується, коли товару залишилося мало</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_on_sale">
+        <source>Shown when the product has a discount</source>
+        <target>Показується, коли на товар є знижка</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_has_manufacturer">
+        <source>Shown when the product has a brand</source>
+        <target>Показується, коли в товару є бренд</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_new_product">
+        <source>Shown when the product is new</source>
+        <target>Показується, коли товар є новинкою</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_empty">
+        <source>Shown when the cart is empty</source>
+        <target>Показується, коли кошик порожній</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_not_empty">
+        <source>Shown when the cart is not empty</source>
+        <target>Показується, коли в кошику щось є</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_logged_in">
+        <source>Shown to signed in customers</source>
+        <target>Показується клієнтам, які увійшли</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_guest">
+        <source>Shown to visitors who are not signed in</source>
+        <target>Показується відвідувачам, які не увійшли</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_catalogue">
+        <source>Catalogue</source>
+        <target>Каталог</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_count">
+        <source>Number of active products matching the brand, category (with subcategories) and feature value. Leave out what you do not need. "words" adds the word in the right form: one|few|many or one|many</source>
+        <target>Кількість активних товарів певного бренду, з категорії (разом із підкатегоріями) і з значенням характеристики. Параметри, які вам не потрібні, видаліть. "words" додає слово у формі, що відповідає числу: один|кілька|багато (наприклад, інструмент|інструменти|інструментів) або один|багато</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_url">
+        <source>Address of the category, or of the brand page, with the feature value selected in the filters</source>
+        <target>Адреса категорії або сторінки бренду зі значенням характеристики, вибраним у фільтрах</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
