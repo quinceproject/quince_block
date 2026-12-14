@@ -19,7 +19,9 @@
 {% endblock %}
 
 {% block quince_body %}
-{% set defaultLang = (languages|filter(l => l.default)|first).id_lang|default(languages|first.id_lang) %}
+{# Treść otwiera się na języku zalogowanego pracownika, potem na języku sklepu,
+   a dopiero na końcu na pierwszym z listy. #}
+{% set defaultLang = (languages|filter(l => l.employee ?? false)|first).id_lang|default((languages|filter(l => l.default)|first).id_lang|default(languages|first.id_lang)) %}
 {% set firstShop = shops|first.id|default(0) %}
 
 {# Dane formularza reguł: w elemencie skryptu, nie w atrybucie, bo nazwy

@@ -1,0 +1,1328 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lv-LV" datatype="plaintext" original="ModulesQuinceblockAdmin">
+    <body>
+
+      <trans-unit id="quince.block.rules">
+        <source>Rules</source>
+        <target>Noteikumi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_rules_decide_where_the_block">
+        <source>Include rules decide where the block shows, exclude rules hide it. With no include rule the block shows everywhere its hooks are.</source>
+        <target>Iekļaušanas noteikumi nosaka, kur bloks tiek rādīts, izslēgšanas noteikumi to paslēpj. Ja nav neviena iekļaušanas noteikuma, bloks tiek rādīts visur, kur ir tā āķi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.add_rule">
+        <source>Add rule</source>
+        <target>Pievienot noteikumu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_shows_on">
+        <source>No rules. The block shows on every page where its hooks are.</source>
+        <target>Nav noteikumu. Bloks tiek rādīts katrā lapā, kurā ir tā āķi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude">
+        <source>Exclude</source>
+        <target>Izslēgt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include">
+        <source>Include</source>
+        <target>Iekļaut</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit">
+        <source>Edit</source>
+        <target>Rediģēt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete">
+        <source>Delete</source>
+        <target>Dzēst</target>
+      </trans-unit>
+      <trans-unit id="quince.block.edit_rule">
+        <source>Edit rule</source>
+        <target>Rediģēt noteikumu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_rule">
+        <source>New rule</source>
+        <target>Jauns noteikums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_type">
+        <source>Rule type</source>
+        <target>Noteikuma veids</target>
+      </trans-unit>
+      <trans-unit id="quince.block.effect">
+        <source>Effect</source>
+        <target>Darbība</target>
+      </trans-unit>
+      <trans-unit id="quince.block.include_show_when_it_matches">
+        <source>Include: show when it matches</source>
+        <target>Iekļaut: rādīt, ja atbilst</target>
+      </trans-unit>
+      <trans-unit id="quince.block.exclude_hide_when_it_matches">
+        <source>Exclude: hide when it matches</source>
+        <target>Izslēgt: paslēpt, ja atbilst</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove">
+        <source>Remove</source>
+        <target>Noņemt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cancel">
+        <source>Cancel</source>
+        <target>Atcelt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_rule">
+        <source>Save rule</source>
+        <target>Saglabāt noteikumu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.last_saved_date">
+        <source>Last saved: %date%</source>
+        <target>Pēdējoreiz saglabāts: %date%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.back_to_the_list">
+        <source>Back to the list</source>
+        <target>Atpakaļ uz sarakstu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_changes">
+        <source>Save changes</source>
+        <target>Saglabāt izmaiņas</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_block">
+        <source>Create block</source>
+        <target>Izveidot bloku</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_this_rule">
+        <source>Remove this rule?</source>
+        <target>Noņemt šo noteikumu?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_to_search">
+        <source>Type to search...</source>
+        <target>Rakstiet, lai meklētu...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nothing_found">
+        <source>Nothing found.</source>
+        <target>Nekas netika atrasts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose">
+        <source>(choose)</source>
+        <target>(izvēlieties)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any">
+        <source>(any)</source>
+        <target>(jebkurš)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.type_a_word_and_press_enter">
+        <source>Type a word and press Enter</source>
+        <target>Ierakstiet vārdu un nospiediet Enter</target>
+      </trans-unit>
+      <trans-unit id="quince.block.title">
+        <source>Title</source>
+        <target>Nosaukums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.seen_only_in_the_back_office">
+        <source>Seen only in the back office</source>
+        <target>Redzams tikai administrācijas panelī</target>
+      </trans-unit>
+      <trans-unit id="quince.block.helps_you_find_the_block_in">
+        <source>Helps you find the block in this panel. Visitors do not see it.</source>
+        <target>Palīdz atrast bloku šajā panelī. Apmeklētāji to neredz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.status">
+        <source>Status</source>
+        <target>Status</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_shop">
+        <source>Shown in the shop</source>
+        <target>Redzams veikalā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content">
+        <source>Content</source>
+        <target>Saturs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.display">
+        <source>Display</source>
+        <target>Attēlošana</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test">
+        <source>A/B test</source>
+        <target>A/B tests</target>
+      </trans-unit>
+      <trans-unit id="quince.block.history">
+        <source>History</source>
+        <target>Vēsture</target>
+      </trans-unit>
+      <trans-unit id="quince.block.html_of_the_block_separately_for">
+        <source>HTML of the block, separately for each shop and language.</source>
+        <target>Bloka HTML kods, atsevišķi katram veikalam un valodai.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop">
+        <source>Shop</source>
+        <target>Veikals</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_content">
+        <source>no content</source>
+        <target>nav satura</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_in_the_hooks_the_block">
+        <source>Shown in the hooks the block is assigned to. Placeholders below are replaced with shop data.</source>
+        <target>Tiek rādīts āķos, kuriem bloks ir piešķirts. Tālāk norādītie vietturi tiek aizstāti ar veikala datiem.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content">
+        <source>Variant B content</source>
+        <target>B varianta saturs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown_to_half_of_the_visitors">
+        <source>Shown to half of the visitors while the A/B test is on.</source>
+        <target>Tiek rādīts pusei apmeklētāju, kamēr A/B tests ir ieslēgts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_in_the_page_head">
+        <source>Code in the page head</source>
+        <target>Kods lapas galvenē</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_to_head_on_pages_where">
+        <source>Added to &lt;head&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Tiek pievienots &lt;head&gt; sadaļai lapās, kurās bloks atbilst saviem noteikumiem un grafikam.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.code_before_the_end_of_the">
+        <source>Code before the end of the page</source>
+        <target>Kods pirms lapas beigām</target>
+      </trans-unit>
+      <trans-unit id="quince.block.added_before_body_on_pages_where">
+        <source>Added before &lt;/body&gt; on pages where the block passes its rules and schedule.</source>
+        <target>Tiek pievienots pirms &lt;/body&gt; lapās, kurās bloks atbilst saviem noteikumiem un grafikam.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.placeholders">
+        <source>Placeholders</source>
+        <target>Vietturi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.click_a_placeholder_to_insert_it">
+        <source>Click a placeholder to insert it where the cursor is in the last field you used.</source>
+        <target>Noklikšķiniet uz viettura, lai to ievietotu kursora vietā pēdējā izmantotajā laukā.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where">
+        <source>Where</source>
+        <target>Kur</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks_put_the_block_in_a">
+        <source>Hooks put the block in a place on the page. Several blocks in one hook are shown by position, lowest first.</source>
+        <target>Āķi novieto bloku noteiktā lapas vietā. Ja vienā āķī ir vairāki bloki, tie tiek rādīti pēc pozīcijas, sākot ar zemāko.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hooks">
+        <source>Hooks</source>
+        <target>Āķi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.selected">
+        <source>selected</source>
+        <target>atlasīti</target>
+      </trans-unit>
+      <trans-unit id="quince.block.none">
+        <source>None</source>
+        <target>Nav</target>
+      </trans-unit>
+      <trans-unit id="quince.block.off">
+        <source>off</source>
+        <target>izslēgts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook_exists_yet">
+        <source>No hook exists yet.</source>
+        <target>Vēl nav neviena āķa.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_hook">
+        <source>Create a hook</source>
+        <target>Izveidot āķi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shops">
+        <source>Shops</source>
+        <target>Veikali</target>
+      </trans-unit>
+      <trans-unit id="quince.block.also_shown_in_count_shops_outside">
+        <source>Also shown in %count% shops outside the current shop context. Switch the context to change them.</source>
+        <target>Tiek rādīts arī ārpus pašreizējā veikala konteksta esošajos veikalos (%count%). Pārslēdziet kontekstu, lai tos mainītu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.position">
+        <source>Position</source>
+        <target>Pozīcija</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when">
+        <source>When</source>
+        <target>Kad</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_fields_mean_no_limit_times">
+        <source>Empty fields mean no limit. Times follow the shop time zone.</source>
+        <target>Tukšs lauks nozīmē, ka ierobežojuma nav. Laiks tiek skaitīts pēc veikala laika joslas.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_date">
+        <source>From date</source>
+        <target>Datums no</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_date">
+        <source>To date</source>
+        <target>Datums līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_hour">
+        <source>From hour</source>
+        <target>Stunda no</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to_hour">
+        <source>To hour</source>
+        <target>Stunda līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_end_hour_earlier_than_the">
+        <source>An end hour earlier than the start hour runs past midnight.</source>
+        <target>Ja beigu stunda ir agrāka par sākuma stundu, laika posms turpinās pāri pusnaktij.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.days_of_the_week">
+        <source>Days of the week</source>
+        <target>Nedēļas dienas</target>
+      </trans-unit>
+      <trans-unit id="quince.block.mon">
+        <source>Mon</source>
+        <target>P</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tue">
+        <source>Tue</source>
+        <target>O</target>
+      </trans-unit>
+      <trans-unit id="quince.block.wed">
+        <source>Wed</source>
+        <target>T</target>
+      </trans-unit>
+      <trans-unit id="quince.block.thu">
+        <source>Thu</source>
+        <target>C</target>
+      </trans-unit>
+      <trans-unit id="quince.block.fri">
+        <source>Fri</source>
+        <target>Pk</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sat">
+        <source>Sat</source>
+        <target>S</target>
+      </trans-unit>
+      <trans-unit id="quince.block.sun">
+        <source>Sun</source>
+        <target>Sv</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_day_selected_means_every_day">
+        <source>No day selected means every day.</source>
+        <target>Ja neviena diena nav atzīmēta, tas nozīmē katru dienu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rules_and_loading">
+        <source>Rules and loading</source>
+        <target>Noteikumi un ielāde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_the_block_when">
+        <source>Show the block when</source>
+        <target>Rādīt bloku, ja</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_include_rules_match">
+        <source>All include rules match</source>
+        <target>Atbilst visi iekļaušanas noteikumi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_include_rule_matches">
+        <source>Any include rule matches</source>
+        <target>Atbilst jebkurš iekļaušanas noteikums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.an_exclude_rule_that_matches_always">
+        <source>An exclude rule that matches always hides the block.</source>
+        <target>Atbilstošs izslēgšanas noteikums vienmēr paslēpj bloku.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh">
+        <source>Refresh</source>
+        <target>Atsvaidzināšana</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_when_the_cart_changes">
+        <source>Reload when the cart changes</source>
+        <target>Ielādēt no jauna, kad mainās grozs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.for_blocks_that_show_cart_values">
+        <source>For blocks that show cart values, such as the amount missing to free shipping.</source>
+        <target>Blokiem, kas rāda groza datus, piemēram, summu, kas trūkst līdz bezmaksas piegādei.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.lazy_loading">
+        <source>Lazy loading</source>
+        <target>Atliktā ielāde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.load_when_it_scrolls_into_view">
+        <source>Load when it scrolls into view</source>
+        <target>Ielādēt, kad bloks parādās ekrānā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.speeds_up_the_page_for_blocks">
+        <source>Speeds up the page for blocks far below the fold.</source>
+        <target>Paātrina lapu, ja bloks atrodas tālu zem pirmā ekrāna.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.half_of_the_visitors_see_the">
+        <source>Half of the visitors see the content, the other half the variant B content. Views and clicks are counted only with the visitor's consent to statistics.</source>
+        <target>Puse apmeklētāju redz saturu, otra puse redz B varianta saturu. Skatījumi un klikšķi tiek skaitīti tikai ar apmeklētāja piekrišanu statistikai.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.test">
+        <source>Test</source>
+        <target>Test</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_b_test_on">
+        <source>A/B test on</source>
+        <target>A/B tests ieslēgts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant_b_content_is_set_in">
+        <source>Variant B content is set in the Content section.</source>
+        <target>B varianta saturu iestata sadaļā Saturs.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.winner">
+        <source>Winner</source>
+        <target>Uzvarētājs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show_only_the_better_variant_once">
+        <source>Show only the better variant once the test is decided</source>
+        <target>Kad tests ir izšķirts, rādīt tikai labāko variantu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_before_deciding">
+        <source>Views before deciding</source>
+        <target>Skatījumi līdz izšķiršanai</target>
+      </trans-unit>
+      <trans-unit id="quince.block.per_variant_at_least_100">
+        <source>Per variant, at least 100.</source>
+        <target>Katram variantam, vismaz 100.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_in_the_shop">
+        <source>Preview in the shop</source>
+        <target>Priekšskatījums veikalā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_private_link_that_shows_the">
+        <source>A private link that shows the saved block even when it is switched off, outside its schedule or hidden by its rules. Anyone with the link can open it.</source>
+        <target>Privāta saite, kas parāda saglabāto bloku arī tad, ja tas ir izslēgts, ārpus grafika vai paslēpts ar noteikumiem. To var atvērt ikviens, kam ir saite.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.preview_link">
+        <source>Preview link</source>
+        <target>Priekšskatījuma saite</target>
+      </trans-unit>
+      <trans-unit id="quince.block.open">
+        <source>Open</source>
+        <target>Atvērt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_current_link_will_stop_working">
+        <source>The current link will stop working. Continue?</source>
+        <target>Pašreizējā saite pārstās darboties. Turpināt?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_link">
+        <source>New link</source>
+        <target>Jauna saite</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_a_preview_link">
+        <source>Create a preview link</source>
+        <target>Izveidot priekšskatījuma saiti</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results">
+        <source>Results</source>
+        <target>Rezultāti</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_days_shops_of_the_current">
+        <source>All days, shops of the current context.</source>
+        <target>Visas dienas, pašreizējā konteksta veikali.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_views_and_clicks_of">
+        <source>Clear the views and clicks of this block and start counting again?</source>
+        <target>Dzēst šī bloka skatījumus un klikšķus un sākt skaitīt no jauna?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reset_the_test">
+        <source>Reset the test</source>
+        <target>Atiestatīt testu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.variant">
+        <source>Variant</source>
+        <target>Variants</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views">
+        <source>Views</source>
+        <target>Skatījumi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clicks">
+        <source>Clicks</source>
+        <target>Klikšķi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ctr">
+        <source>CTR</source>
+        <target>CTR</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_content">
+        <source>A (content)</source>
+        <target>A (saturs)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.b_variant_b_content">
+        <source>B (variant B content)</source>
+        <target>B (B varianta saturs)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.results_appear_here_after_the_block">
+        <source>Results appear here after the block is saved.</source>
+        <target>Rezultāti šeit parādīsies pēc bloka saglabāšanas.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save_the_block_first_then_add">
+        <source>Save the block first, then add its rules.</source>
+        <target>Vispirms saglabājiet bloku, pēc tam pievienojiet tā noteikumus.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_types_are_not_available_check">
+        <source>Rule types are not available. Check that the module files are complete.</source>
+        <target>Noteikumu veidi nav pieejami. Pārbaudiet, vai moduļa faili ir pilnīgi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.the_block_is_saved_here_before">
+        <source>The block is saved here before every change, with its content, display settings and rules. The last %count% versions are kept.</source>
+        <target>Pirms katras izmaiņas bloks šeit tiek saglabāts kopā ar saturu, attēlošanas iestatījumiem un noteikumiem. Glabāto versiju skaits: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved">
+        <source>Saved</source>
+        <target>Saglabāts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.employee">
+        <source>Employee</source>
+        <target>Darbinieks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.untitled_block">
+        <source>Untitled block</source>
+        <target>Bloks bez nosaukuma</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore_this_version_the_current_state">
+        <source>Restore this version? The current state is saved to the history first.</source>
+        <target>Atjaunot šo versiju? Pašreizējais stāvoklis vispirms tiks saglabāts vēsturē.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.restore">
+        <source>Restore</source>
+        <target>Atjaunot</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_earlier_versions_yet_the_first">
+        <source>No earlier versions yet. The first one appears after the next change.</source>
+        <target>Agrāku versiju vēl nav. Pirmā parādīsies pēc nākamās izmaiņas.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_block">
+        <source>New block</source>
+        <target>Jauns bloks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_by_title_or_id">
+        <source>Search by title or ID...</source>
+        <target>Meklēt pēc nosaukuma vai ID...</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_statuses">
+        <source>All statuses</source>
+        <target>Visi statusi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.active">
+        <source>Active</source>
+        <target>Aktīvs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.inactive">
+        <source>Inactive</source>
+        <target>Neaktīvs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.filter">
+        <source>Filter</source>
+        <target>Filtrēt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear">
+        <source>Clear</source>
+        <target>Notīrīt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_on">
+        <source>Turn on</source>
+        <target>Ieslēgt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.turn_off">
+        <source>Turn off</source>
+        <target>Izslēgt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_the_selected_blocks_with_their">
+        <source>Delete the selected blocks with their rules and statistics?</source>
+        <target>Dzēst atlasītos blokus kopā ar to noteikumiem un statistiku?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_selected">
+        <source>Delete selected</source>
+        <target>Dzēst atlasītos</target>
+      </trans-unit>
+      <trans-unit id="quince.block.select_all_rows_on_this_page">
+        <source>Select all rows on this page</source>
+        <target>Atlasīt visas rindas šajā lapā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.id">
+        <source>ID</source>
+        <target>ID</target>
+      </trans-unit>
+      <trans-unit id="quince.block.schedule">
+        <source>Schedule</source>
+        <target>Grafiks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_rule_matches">
+        <source>Any rule matches</source>
+        <target>Atbilst jebkurš noteikums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_rules_match">
+        <source>All rules match</source>
+        <target>Atbilst visi noteikumi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hook">
+        <source>No hook</source>
+        <target>Nav āķa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_shop">
+        <source>No shop</source>
+        <target>Nav veikala</target>
+      </trans-unit>
+      <trans-unit id="quince.block.always">
+        <source>Always</source>
+        <target>Vienmēr</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_switched_on">
+        <source>Block switched on</source>
+        <target>Bloks ieslēgts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.duplicate">
+        <source>Duplicate</source>
+        <target>Dublēt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_block_with_its_rules">
+        <source>Delete this block with its rules and statistics?</source>
+        <target>Dzēst šo bloku kopā ar tā noteikumiem un statistiku?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_matches_the_filter">
+        <source>No block matches the filter.</source>
+        <target>Filtram neatbilst neviens bloks.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_blocks_yet_create_the_first">
+        <source>No blocks yet. Create the first one and assign it to a hook.</source>
+        <target>Bloku vēl nav. Izveidojiet pirmo un piešķiriet to āķim.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.clear_the_filter">
+        <source>Clear the filter</source>
+        <target>Notīrīt filtru</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_the_first_block">
+        <source>Create the first block</source>
+        <target>Izveidot pirmo bloku</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_page_of_pages_total_blocks">
+        <source>Page %page% of %pages%, %total% blocks</source>
+        <target>%page%. lapa no %pages%, bloku skaits: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.total_blocks">
+        <source>%total% blocks</source>
+        <target>Bloku skaits: %total%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.new_hook">
+        <source>New hook</source>
+        <target>Jauns āķis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_hook_is_a_place_in">
+        <source>A hook is a place in the theme. After creating it, put the code shown below in the theme template where the blocks should appear.</source>
+        <target>Āķis ir vieta motīvā. Pēc tā izveides ievietojiet tālāk redzamo kodu motīva veidnē vietā, kur jāparādās blokiem.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.name">
+        <source>Name</source>
+        <target>Nosaukums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.homebanner">
+        <source>HomeBanner</source>
+        <target>HomeBanner</target>
+      </trans-unit>
+      <trans-unit id="quince.block.letters_digits_and_underscores">
+        <source>Letters, digits and underscores.</source>
+        <target>Burti, cipari un pasvītras.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.description">
+        <source>Description</source>
+        <target>Apraksts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.where_the_hook_is_in_the">
+        <source>Where the hook is in the theme</source>
+        <target>Kur āķis atrodas motīvā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_are_shown_in_it">
+        <source>Blocks are shown in it</source>
+        <target>Tajā tiek rādīti bloki</target>
+      </trans-unit>
+      <trans-unit id="quince.block.create_hook">
+        <source>Create hook</source>
+        <target>Izveidot āķi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hook">
+        <source>Hook</source>
+        <target>Hook</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks">
+        <source>Blocks</source>
+        <target>Bloki</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_this_hook_blocks_assigned_to">
+        <source>Delete this hook? Blocks assigned to it stop showing there.</source>
+        <target>Dzēst šo āķi? Tam piešķirtie bloki tajā vairs netiks rādīti.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_the_theme">
+        <source>In the theme</source>
+        <target>Motīvā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.save">
+        <source>Save</source>
+        <target>Saglabāt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_hooks_yet_create_one_above">
+        <source>No hooks yet. Create one above, then assign blocks to it.</source>
+        <target>Āķu vēl nav. Izveidojiet āķi augstāk, pēc tam piešķiriet tam blokus.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_connection_to_the_shop_check">
+        <source>No connection to the shop. Check your network and try again.</source>
+        <target>Nav savienojuma ar veikalu. Pārbaudiet tīklu un mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.you_do_not_have_permission_to">
+        <source>You do not have permission to do this, or the page has expired. Reload the page and try again.</source>
+        <target>Jums nav atļaujas to darīt, vai arī lapas derīgums ir beidzies. Pārlādējiet lapu un mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.something_went_wrong_reload_the_page">
+        <source>Something went wrong. Reload the page and try again.</source>
+        <target>Kaut kas nogāja greizi. Pārlādējiet lapu un mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.remove_it_this_cannot_be_undone">
+        <source>Remove it? This cannot be undone.</source>
+        <target>Noņemt? Šo darbību nevar atsaukt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.saved_for_shops">
+        <source>Saved for: %shops%</source>
+        <target>Saglabāts veikaliem: %shops%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.blocks_in_the_shop">
+        <source>Blocks in the shop</source>
+        <target>Bloki veikalā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.refresh_after_cart_changes">
+        <source>Refresh after cart changes</source>
+        <target>Atsvaidzināšana pēc groza izmaiņām</target>
+      </trans-unit>
+      <trans-unit id="quince.block.reload_blocks_that_have_refreshing_switched">
+        <source>Reload blocks that have refreshing switched on</source>
+        <target>Ielādēt no jauna blokus, kuriem ieslēgta atsvaidzināšana</target>
+      </trans-unit>
+      <trans-unit id="quince.block.when_off_no_block_is_reloaded">
+        <source>When off, no block is reloaded after adding to the cart, whatever its own setting.</source>
+        <target>Ja izslēgts, neviens bloks netiek ielādēts no jauna pēc pievienošanas grozam neatkarīgi no tā paša iestatījuma.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.low_stock_threshold">
+        <source>Low stock threshold</source>
+        <target>Zema krājuma slieksnis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_between_if_low_stock_and">
+        <source>Content between {{#if_low_stock}} and {{/if_low_stock}} shows when the product is in stock, at or below this quantity.</source>
+        <target>Saturs starp {{#if_low_stock}} un {{/if_low_stock}} tiek rādīts, ja produkts ir noliktavā un tā daudzums ir vienāds ar šo slieksni vai mazāks.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.custom_css">
+        <source>Custom CSS</source>
+        <target>Pielāgots CSS</target>
+      </trans-unit>
+      <trans-unit id="quince.block.styles_for_your_blocks_added_to">
+        <source>Styles for your blocks, added to every page of the shop. It is kept in the shop settings, so module updates do not overwrite it.</source>
+        <target>Jūsu bloku stili, kas tiek pievienoti katrai veikala lapai. Tie tiek glabāti veikala iestatījumos, tāpēc moduļa atjauninājumi tos nepārraksta.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.views_and_clicks_are_counted_only">
+        <source>Views and clicks are counted only for visitors who agreed to statistics, so the numbers are lower than the real traffic.</source>
+        <target>Skatījumi un klikšķi tiek skaitīti tikai apmeklētājiem, kuri piekrituši statistikai, tāpēc skaitļi ir mazāki par faktisko datplūsmu.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from">
+        <source>From</source>
+        <target>No</target>
+      </trans-unit>
+      <trans-unit id="quince.block.to">
+        <source>To</source>
+        <target>Līdz</target>
+      </trans-unit>
+      <trans-unit id="quince.block.show">
+        <source>Show</source>
+        <target>Rādīt</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block">
+        <source>Block</source>
+        <target>Bloks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_views_in_this_period">
+        <source>No views in this period.</source>
+        <target>Šajā periodā skatījumu nav.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shown">
+        <source>Shown</source>
+        <target>Rādīts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.hidden">
+        <source>Hidden</source>
+        <target>Paslēpts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.depends_on_the_visitor">
+        <source>Depends on the visitor</source>
+        <target>Atkarīgs no apmeklētāja</target>
+      </trans-unit>
+      <trans-unit id="quince.block.matches">
+        <source>Matches</source>
+        <target>Atbilst</target>
+      </trans-unit>
+      <trans-unit id="quince.block.does_not_match">
+        <source>Does not match</source>
+        <target>Neatbilst</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_known">
+        <source>Not known</source>
+        <target>Nav zināms</target>
+      </trans-unit>
+      <trans-unit id="quince.block.home_page">
+        <source>Home page</source>
+        <target>Sākumlapa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category">
+        <source>Category</source>
+        <target>Kategorija</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product">
+        <source>Product</source>
+        <target>Produkts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cart">
+        <source>Cart</source>
+        <target>Grozs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checkout">
+        <source>Checkout</source>
+        <target>Pasūtījuma noformēšana</target>
+      </trans-unit>
+      <trans-unit id="quince.block.cms_page">
+        <source>CMS page</source>
+        <target>CMS lapa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_results">
+        <source>Search results</source>
+        <target>Meklēšanas rezultāti</target>
+      </trans-unit>
+      <trans-unit id="quince.block.brand_page">
+        <source>Brand page</source>
+        <target>Zīmola lapa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.supplier_page">
+        <source>Supplier page</source>
+        <target>Piegādātāja lapa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.other_pages">
+        <source>Other pages</source>
+        <target>Citas lapas</target>
+      </trans-unit>
+      <trans-unit id="quince.block.block_tester">
+        <source>Block tester</source>
+        <target>Bloku testētājs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.checks_whether_a_block_shows_on">
+        <source>Checks whether a block shows on a given page and why, rule by rule, the same way the shop does. Rules about the signed in customer, the cart or the device cannot be checked here and are marked as not known.</source>
+        <target>Pārbauda, vai bloks tiek rādīts konkrētajā lapā un kāpēc, noteikumu pa noteikumam, tieši tāpat kā veikals. Noteikumus par pieteikušos klientu, grozu vai ierīci šeit nevar pārbaudīt, tāpēc tie ir atzīmēti kā nezināmi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_blocks_or_all_in_the">
+        <source>All blocks (or all in the hook)</source>
+        <target>Visi bloki (vai visi āķī)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.any_hook">
+        <source>Any hook</source>
+        <target>Jebkurš āķis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_type">
+        <source>Page type</source>
+        <target>Lapas veids</target>
+      </trans-unit>
+      <trans-unit id="quince.block.from_the_product_or_category">
+        <source>From the product or category</source>
+        <target>No produkta vai kategorijas</target>
+      </trans-unit>
+      <trans-unit id="quince.block.product_id">
+        <source>Product ID</source>
+        <target>Produkta ID</target>
+      </trans-unit>
+      <trans-unit id="quince.block.category_id_listing">
+        <source>Category ID (listing)</source>
+        <target>Kategorijas ID (saraksts)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.date_and_time">
+        <source>Date and time</source>
+        <target>Datums un laiks</target>
+      </trans-unit>
+      <trans-unit id="quince.block.empty_means_now">
+        <source>Empty means now.</source>
+        <target>Tukšs nozīmē tagad.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.language">
+        <source>Language</source>
+        <target>Valoda</target>
+      </trans-unit>
+      <trans-unit id="quince.block.visitor">
+        <source>Visitor</source>
+        <target>Apmeklētājs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.country">
+        <source>Country</source>
+        <target>Valsts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.not_given">
+        <source>Not given</source>
+        <target>Nav norādīts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.currency">
+        <source>Currency</source>
+        <target>Valūta</target>
+      </trans-unit>
+      <trans-unit id="quince.block.shop_default">
+        <source>Shop default</source>
+        <target>Veikala noklusējuma</target>
+      </trans-unit>
+      <trans-unit id="quince.block.search_phrase">
+        <source>Search phrase</source>
+        <target>Meklēšanas frāze</target>
+      </trans-unit>
+      <trans-unit id="quince.block.page_address">
+        <source>Page address</source>
+        <target>Lapas adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_parameter">
+        <source>UTM parameter</source>
+        <target>UTM parametrs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.utm_value">
+        <source>UTM value</source>
+        <target>UTM vērtība</target>
+      </trans-unit>
+      <trans-unit id="quince.block.run_the_test">
+        <source>Run the test</source>
+        <target>Palaist testu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule">
+        <source>Rule</source>
+        <target>Noteikums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.result">
+        <source>Result</source>
+        <target>Rezultāts</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_rules_the_block_is_not">
+        <source>No rules: the block is not limited by rules.</source>
+        <target>Nav noteikumu: bloku neierobežo noteikumi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_block_to_test_for_these">
+        <source>No block to test for these settings.</source>
+        <target>Šiem iestatījumiem nav bloku, ko pārbaudīt.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.export">
+        <source>Export</source>
+        <target>Eksports</target>
+      </trans-unit>
+      <trans-unit id="quince.block.downloads_all_blocks_with_their_content">
+        <source>Downloads all blocks with their content in every shop and language, hooks and rules as a JSON file. Statistics and history are not included.</source>
+        <target>Lejupielādē JSON failā visus blokus ar to saturu visos veikalos un valodās, āķiem un noteikumiem. Statistika un vēsture netiek iekļauta.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.download_json">
+        <source>Download JSON</source>
+        <target>Lejupielādēt JSON</target>
+      </trans-unit>
+      <trans-unit id="quince.block.import">
+        <source>Import</source>
+        <target>Import</target>
+      </trans-unit>
+      <trans-unit id="quince.block.adds_blocks_from_a_file_exported">
+        <source>Adds blocks from a file exported here. The whole file is checked first and saved at once: if anything is wrong, nothing changes. Hooks are matched by name and created when missing.</source>
+        <target>Pievieno blokus no faila, kas eksportēts šeit. Vispirms tiek pārbaudīts viss fails, un tas tiek saglabāts vienā reizē: ja kaut kas nav kārtībā, nekas netiek mainīts. Āķi tiek sasaistīti pēc nosaukuma un izveidoti, ja to trūkst.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.no_file_chosen">
+        <source>No file chosen</source>
+        <target>Nav izvēlēts fails</target>
+      </trans-unit>
+      <trans-unit id="quince.block.a_json_file_from_the_export">
+        <source>A .json file from the export above.</source>
+        <target>.json fails no iepriekš minētā eksporta.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.choose_a_file">
+        <source>Choose a file</source>
+        <target>Izvēlēties failu</target>
+      </trans-unit>
+      <trans-unit id="quince.block.all_current_blocks_their_rules_and">
+        <source>All current blocks, their rules and statistics will be deleted first. Continue?</source>
+        <target>Vispirms tiks dzēsti visi pašreizējie bloki, to noteikumi un statistika. Turpināt?</target>
+      </trans-unit>
+      <trans-unit id="quince.block.delete_all_current_blocks_before_importing">
+        <source>Delete all current blocks before importing</source>
+        <target>Dzēst visus pašreizējos blokus pirms importa</target>
+      </trans-unit>
+      <trans-unit id="quince.block.quince_block">
+        <source>Quince Block</source>
+        <target>Quince Block</target>
+      </trans-unit>
+      <trans-unit id="quince.block.content_blocks_with_display_rules_a">
+        <source>Content blocks with display rules, a schedule and A/B tests, shown in hooks of your own.</source>
+        <target>Satura bloki ar attēlošanas noteikumiem, grafiku un A/B testiem, kas tiek rādīti Jūsu pašu āķos.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.uninstall_the_module_all_blocks_their">
+        <source>Uninstall the module? All blocks, their rules and statistics will be removed.</source>
+        <target>Atinstalēt moduli? Visi bloki, to noteikumi un statistika tiks noņemti.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.in_stock">
+        <source>In stock</source>
+        <target>Ir noliktavā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.out_of_stock">
+        <source>Out of stock</source>
+        <target>Nav noliktavā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.brand_id">
+        <source>Brand ID (brand page)</source>
+        <target>Zīmola ID (zīmola lapa)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.tester.supplier_id">
+        <source>Supplier ID (supplier page)</source>
+        <target>Piegādātāja ID (piegādātāja lapa)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.edit_block">
+        <source>Edit block</source>
+        <target>Rediģēt bloku</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.statistics">
+        <source>Statistics</source>
+        <target>Statistika</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.tools">
+        <source>Tools</source>
+        <target>Rīki</target>
+      </trans-unit>
+      <trans-unit id="quince.block.nav.settings">
+        <source>Settings</source>
+        <target>Iestatījumi</target>
+      </trans-unit>
+
+      <trans-unit id="quince.block.ph.group_shop">
+        <source>Shop and customer</source>
+        <target>Veikals un klients</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.shop_name">
+        <source>Shop name</source>
+        <target>Veikala nosaukums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.customer_name">
+        <source>Customer first name (signed in only)</source>
+        <target>Klienta vārds (tikai pieteikušies)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_name">
+        <source>Product name</source>
+        <target>Produkta nosaukums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.reference">
+        <source>Reference</source>
+        <target>Atsauce</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.ean13">
+        <source>EAN-13</source>
+        <target>EAN-13</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.brand">
+        <source>Brand</source>
+        <target>Zīmols</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_name">
+        <source>Default category name</source>
+        <target>Noklusējuma kategorijas nosaukums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.category_description">
+        <source>Default category description (plain text)</source>
+        <target>Noklusējuma kategorijas apraksts (vienkāršs teksts)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.product_url">
+        <source>Product address</source>
+        <target>Produkta adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.add_to_cart_url">
+        <source>Add to cart address</source>
+        <target>Pievienošanas grozam adrese</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price">
+        <source>Price tax incl.</source>
+        <target>Cena ar PVN</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.price_without_tax">
+        <source>Price tax excl.</source>
+        <target>Cena bez PVN</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_status">
+        <source>Stock status</source>
+        <target>Krājuma statuss</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.stock_quantity">
+        <source>Stock quantity</source>
+        <target>Krājuma daudzums</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.weight">
+        <source>Weight</source>
+        <target>Svars</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total">
+        <source>Cart total without shipping</source>
+        <target>Groza summa bez piegādes</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_total_with_shipping">
+        <source>Cart total with shipping</source>
+        <target>Groza summa ar piegādi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.cart_products_count">
+        <source>Number of products in cart</source>
+        <target>Produktu skaits grozā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_free_shipping">
+        <source>Free shipping</source>
+        <target>Bezmaksas piegāde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_threshold">
+        <source>Free shipping threshold</source>
+        <target>Bezmaksas piegādes slieksnis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining">
+        <source>Amount missing to free shipping</source>
+        <target>Summa, kas trūkst līdz bezmaksas piegādei</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_remaining_raw">
+        <source>Amount missing to free shipping, as a number</source>
+        <target>Summa, kas trūkst līdz bezmaksas piegādei, kā skaitlis</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_progress">
+        <source>Progress to free shipping in percent</source>
+        <target>Virzība līdz bezmaksas piegādei procentos</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.free_shipping_achieved">
+        <source>Free shipping reached (1 or 0)</source>
+        <target>Bezmaksas piegāde sasniegta (1 vai 0)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_conditions">
+        <source>Conditions</source>
+        <target>Nosacījumi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_not_achieved">
+        <source>Shown until free shipping is reached</source>
+        <target>Tiek rādīts, līdz sasniegta bezmaksas piegāde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_free_shipping_achieved">
+        <source>Shown when free shipping is reached</source>
+        <target>Tiek rādīts, kad sasniegta bezmaksas piegāde</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_in_stock">
+        <source>Shown when the product is in stock</source>
+        <target>Tiek rādīts, kad produkts ir noliktavā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_out_of_stock">
+        <source>Shown when the product is out of stock</source>
+        <target>Tiek rādīts, kad produkta nav noliktavā</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_low_stock">
+        <source>Shown when the product stock is low</source>
+        <target>Tiek rādīts, kad produkta krājums ir zems</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_on_sale">
+        <source>Shown when the product has a discount</source>
+        <target>Tiek rādīts, kad produktam ir atlaide</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_has_manufacturer">
+        <source>Shown when the product has a brand</source>
+        <target>Tiek rādīts, kad produktam ir zīmols</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_new_product">
+        <source>Shown when the product is new</source>
+        <target>Tiek rādīts, kad produkts ir jauns</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_empty">
+        <source>Shown when the cart is empty</source>
+        <target>Tiek rādīts, kad grozs ir tukšs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_cart_not_empty">
+        <source>Shown when the cart is not empty</source>
+        <target>Tiek rādīts, kad grozs nav tukšs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_logged_in">
+        <source>Shown to signed in customers</source>
+        <target>Tiek rādīts pieteikušamies klientiem</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.if_guest">
+        <source>Shown to visitors who are not signed in</source>
+        <target>Tiek rādīts apmeklētājiem, kuri nav pieteikušies</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.group_catalogue">
+        <source>Catalogue</source>
+        <target>Katalogs</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_count">
+        <source>Number of active products matching the brand, category (with subcategories) and feature value. Leave out what you do not need. "words" adds the word in the right form: one|few|many or one|many</source>
+        <target>Aktīvo produktu skaits, kas atbilst zīmolam, kategorijai (kopā ar apakškategorijām) un īpašības vērtībai. Izlaidiet to, kas Jums nav vajadzīgs. "words" pievieno vārdu skaitlim atbilstošā formā: viens|daži|daudzi vai viens|daudzi</target>
+      </trans-unit>
+      <trans-unit id="quince.block.ph.products_url">
+        <source>Address of the category, or of the brand page, with the feature value selected in the filters</source>
+        <target>Kategorijas vai zīmola lapas adrese ar filtros atlasītu īpašības vērtību</target>
+      </trans-unit>
+
+      <!-- Zasięg bloku, gdy panel jest w kontekście wszystkich sklepów (BlockBaseController). -->
+      <trans-unit id="quince.block.all_shops">
+        <source>All shops</source>
+        <target>Visi veikali</target>
+      </trans-unit>
+
+      <!-- Komunikaty po akcjach w panelu (kontrolery Admin: bloki, edycja, hooki, reguły, ustawienia, narzędzia). -->
+      <trans-unit id="quince.block.msg.invalid_token">
+        <source>Invalid security token, please reload the page and try again.</source>
+        <target>Nederīgs drošības marķieris. Lūdzu, pārlādējiet lapu un mēģiniet vēlreiz.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.unknown_rule_type">
+        <source>Unknown rule type, ignored in the shop.</source>
+        <target>Nezināms noteikuma veids, veikals to izlaiž.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.block_gone">
+        <source>This block no longer exists.</source>
+        <target>Šis bloks vairs nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_permission_add">
+        <source>You do not have permission to add this.</source>
+        <target>Jums nav tiesību to pievienot.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.save_failed">
+        <source>The block could not be saved: %error%</source>
+        <target>Bloku neizdevās saglabāt: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_hook">
+        <source>The block has no hook yet, so it is not shown anywhere.</source>
+        <target>Blokam vēl nav āķa, tāpēc tas netiek rādīts nekur.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.saved">
+        <source>Block saved.</source>
+        <target>Bloks saglabāts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.preview_link_new">
+        <source>A new preview link is ready. The previous link no longer works.</source>
+        <target>Jaunā priekšskatījuma saite ir gatava. Iepriekšējā saite vairs nedarbojas.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.test_cleared">
+        <source>The test results were cleared. Counting starts again.</source>
+        <target>Testa rezultāti notīrīti. Skaitīšana sākas no jauna.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_gone">
+        <source>This version no longer exists.</source>
+        <target>Šī versija vairs nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_restore_failed">
+        <source>The version could not be restored: %error%</source>
+        <target>Versiju neizdevās atjaunot: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_restored">
+        <source>Version restored.</source>
+        <target>Versija atjaunota.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.end_before_start">
+        <source>The end date is before the start date, so the block will not show.</source>
+        <target>Beigu datums ir agrāks par sākuma datumu, tāpēc bloks netiks rādīts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.select_block">
+        <source>Select at least one block.</source>
+        <target>Atzīmējiet vismaz vienu bloku.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.blocks_updated">
+        <source>Blocks updated.</source>
+        <target>Bloki atjaunināti.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_permission_delete">
+        <source>You do not have permission to delete this.</source>
+        <target>Jums nav tiesību to dzēst.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.blocks_deleted">
+        <source>Blocks deleted.</source>
+        <target>Bloki dzēsti.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.copy_suffix">
+        <source>(copy)</source>
+        <target>(kopija)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.duplicated">
+        <source>Block duplicated. The copy is switched off until you turn it on.</source>
+        <target>Bloks dublēts. Kopija ir izslēgta, līdz Jūs to ieslēgsiet.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.deleted">
+        <source>Block deleted.</source>
+        <target>Bloks dzēsts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_gone">
+        <source>This hook no longer exists.</source>
+        <target>Šis āķis vairs nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_saved">
+        <source>Hook saved.</source>
+        <target>Āķis saglabāts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_name_rule">
+        <source>Use letters, digits and underscores only, up to 40 characters.</source>
+        <target>Izmantojiet tikai burtus, ciparus un apakšsvītras, ne vairāk kā 40 rakstzīmes.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_exists">
+        <source>A hook with this name already exists.</source>
+        <target>Āķis ar šādu nosaukumu jau pastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_attach_failed">
+        <source>The module could not be attached to this hook.</source>
+        <target>Moduli neizdevās piesaistīt šim āķim.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_created">
+        <source>Hook %name% created. Put {hook h='%name%'} in the theme where the blocks should appear.</source>
+        <target>Āķis %name% izveidots. Ievietojiet {hook h='%name%'} motīvā tur, kur jārāda bloki.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_deleted">
+        <source>Hook deleted. Blocks assigned to it are no longer shown there.</source>
+        <target>Āķis dzēsts. Tam piešķirtie bloki tur vairs netiek rādīti.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_gone">
+        <source>This rule no longer exists.</source>
+        <target>Šis noteikums vairs nepastāv.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_saved">
+        <source>Rule saved.</source>
+        <target>Noteikums saglabāts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_removed">
+        <source>Rule removed.</source>
+        <target>Noteikums noņemts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.unknown_list">
+        <source>Unknown list.</source>
+        <target>Nezināms saraksts.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.settings_saved">
+        <source>Settings saved.</source>
+        <target>Iestatījumi saglabāti.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_choose_file">
+        <source>Choose a JSON file exported from Quince Block.</source>
+        <target>Izvēlieties JSON failu, kas eksportēts no Quince Block.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_too_large">
+        <source>The file is larger than 10 MB.</source>
+        <target>Fails ir lielāks par 10 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_invalid_json">
+        <source>The file is not valid JSON.</source>
+        <target>Fails nav derīgs JSON.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_nothing">
+        <source>Nothing was imported. %error%</source>
+        <target>Nekas netika importēts. %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_count">
+        <source>Imported blocks: %count%.</source>
+        <target>Importēto bloku skaits: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_skipped_shops">
+        <source>Shops missing in this installation were skipped: %ids%.</source>
+        <target>Izlaisti veikali, kuru šajā instalācijā nav: %ids%.</target>
+      </trans-unit>
+
+      <!-- Opis reguły na liście reguł bloku i w testerze (src/Ui/RuleSummary.php, etykiety zastępcze pól). -->
+      <trans-unit id="quince.block.rule_label.group">
+        <source>Customer groups</source>
+        <target>Klientu grupas</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_label.children">
+        <source>Include subcategories</source>
+        <target>Ar apakškategorijām</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_label.contains">
+        <source>Address contains</source>
+        <target>Adrese satur</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

@@ -178,14 +178,17 @@ abstract class BlockBaseController extends PrestaShopAdminController
     }
 
     /**
-     * Języki sklepu do pól treści. Domyślny język sklepu otwiera się pierwszy.
+     * Języki sklepu do pól treści. Otwiera się język zalogowanego pracownika,
+     * a gdy go nie ma na liście, domyślny język sklepu.
      *
-     * @return array<int,array{id_lang:int,name:string,iso_code:string,default:bool}>
+     * @return array<int,array{id_lang:int,name:string,iso_code:string,default:bool,employee:bool}>
      */
     protected function languages(): array
     {
         $out = [];
         $default = (int) \Configuration::get('PS_LANG_DEFAULT');
+        $employee = \Context::getContext()->employee;
+        $employeeLang = $employee ? (int) $employee->id_lang : 0;
 
         foreach (\Language::getLanguages(false) as $language) {
             $out[] = [
@@ -193,6 +196,7 @@ abstract class BlockBaseController extends PrestaShopAdminController
                 'name' => (string) $language['name'],
                 'iso_code' => (string) $language['iso_code'],
                 'default' => (int) $language['id_lang'] === $default,
+                'employee' => (int) $language['id_lang'] === $employeeLang,
             ];
         }
 

@@ -1149,6 +1149,180 @@
         <target>Адреса категорії або сторінки бренду зі значенням характеристики, вибраним у фільтрах</target>
       </trans-unit>
 
+      <!-- Zasięg bloku, gdy panel jest w kontekście wszystkich sklepów (BlockBaseController). -->
+      <trans-unit id="quince.block.all_shops">
+        <source>All shops</source>
+        <target>Усі магазини</target>
+      </trans-unit>
+
+      <!-- Komunikaty po akcjach w panelu (kontrolery Admin: bloki, edycja, hooki, reguły, ustawienia, narzędzia). -->
+      <trans-unit id="quince.block.msg.invalid_token">
+        <source>Invalid security token, please reload the page and try again.</source>
+        <target>Недійсний токен безпеки. Оновіть сторінку та спробуйте ще раз.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.unknown_rule_type">
+        <source>Unknown rule type, ignored in the shop.</source>
+        <target>Невідомий тип правила, магазин його пропускає.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.block_gone">
+        <source>This block no longer exists.</source>
+        <target>Цього блоку більше не існує.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_permission_add">
+        <source>You do not have permission to add this.</source>
+        <target>У вас немає дозволу на додавання.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.save_failed">
+        <source>The block could not be saved: %error%</source>
+        <target>Не вдалося зберегти блок: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_hook">
+        <source>The block has no hook yet, so it is not shown anywhere.</source>
+        <target>Блок ще не має хука, тому ніде не показується.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.saved">
+        <source>Block saved.</source>
+        <target>Блок збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.preview_link_new">
+        <source>A new preview link is ready. The previous link no longer works.</source>
+        <target>Нове посилання для попереднього перегляду готове. Попереднє посилання більше не працює.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.test_cleared">
+        <source>The test results were cleared. Counting starts again.</source>
+        <target>Результати тесту очищено. Підрахунок починається заново.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_gone">
+        <source>This version no longer exists.</source>
+        <target>Цієї версії більше не існує.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_restore_failed">
+        <source>The version could not be restored: %error%</source>
+        <target>Не вдалося відновити версію: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_restored">
+        <source>Version restored.</source>
+        <target>Версію відновлено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.end_before_start">
+        <source>The end date is before the start date, so the block will not show.</source>
+        <target>Дата завершення раніша за дату початку, тому блок не показуватиметься.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.select_block">
+        <source>Select at least one block.</source>
+        <target>Виберіть принаймні один блок.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.blocks_updated">
+        <source>Blocks updated.</source>
+        <target>Блоки оновлено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_permission_delete">
+        <source>You do not have permission to delete this.</source>
+        <target>У вас немає дозволу на видалення.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.blocks_deleted">
+        <source>Blocks deleted.</source>
+        <target>Блоки видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.copy_suffix">
+        <source>(copy)</source>
+        <target>(копія)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.duplicated">
+        <source>Block duplicated. The copy is switched off until you turn it on.</source>
+        <target>Блок дубльовано. Копія вимкнена, доки ви її не ввімкнете.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.deleted">
+        <source>Block deleted.</source>
+        <target>Блок видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_gone">
+        <source>This hook no longer exists.</source>
+        <target>Цього хука більше не існує.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_saved">
+        <source>Hook saved.</source>
+        <target>Хук збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_name_rule">
+        <source>Use letters, digits and underscores only, up to 40 characters.</source>
+        <target>Використовуйте лише літери, цифри та підкреслення, щонайбільше 40 символів.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_exists">
+        <source>A hook with this name already exists.</source>
+        <target>Хук із такою назвою вже існує.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_attach_failed">
+        <source>The module could not be attached to this hook.</source>
+        <target>Не вдалося під’єднати модуль до цього хука.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_created">
+        <source>Hook %name% created. Put {hook h='%name%'} in the theme where the blocks should appear.</source>
+        <target>Хук %name% створено. Вставте {hook h='%name%'} у тему там, де мають показуватися блоки.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_deleted">
+        <source>Hook deleted. Blocks assigned to it are no longer shown there.</source>
+        <target>Хук видалено. Призначені до нього блоки там більше не показуються.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_gone">
+        <source>This rule no longer exists.</source>
+        <target>Цього правила більше не існує.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_saved">
+        <source>Rule saved.</source>
+        <target>Правило збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_removed">
+        <source>Rule removed.</source>
+        <target>Правило видалено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.unknown_list">
+        <source>Unknown list.</source>
+        <target>Невідомий список.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.settings_saved">
+        <source>Settings saved.</source>
+        <target>Налаштування збережено.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_choose_file">
+        <source>Choose a JSON file exported from Quince Block.</source>
+        <target>Виберіть файл JSON, експортований із Quince Block.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_too_large">
+        <source>The file is larger than 10 MB.</source>
+        <target>Файл більший за 10 МБ.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_invalid_json">
+        <source>The file is not valid JSON.</source>
+        <target>Файл не є коректним JSON.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_nothing">
+        <source>Nothing was imported. %error%</source>
+        <target>Нічого не імпортовано. %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_count">
+        <source>Imported blocks: %count%.</source>
+        <target>Імпортовано блоків: %count%.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_skipped_shops">
+        <source>Shops missing in this installation were skipped: %ids%.</source>
+        <target>Пропущено магазини, яких немає в цій інсталяції: %ids%.</target>
+      </trans-unit>
+
+      <!-- Opis reguły na liście reguł bloku i w testerze (src/Ui/RuleSummary.php, etykiety zastępcze pól). -->
+      <trans-unit id="quince.block.rule_label.group">
+        <source>Customer groups</source>
+        <target>Групи клієнтів</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_label.children">
+        <source>Include subcategories</source>
+        <target>Разом із підкатегоріями</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_label.contains">
+        <source>Address contains</source>
+        <target>Адреса містить</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>

@@ -1149,6 +1149,180 @@
         <target>Indirizzo della categoria, o della pagina della marca, con il valore della caratteristica selezionato nei filtri</target>
       </trans-unit>
 
+      <!-- Zasięg bloku, gdy panel jest w kontekście wszystkich sklepów (BlockBaseController). -->
+      <trans-unit id="quince.block.all_shops">
+        <source>All shops</source>
+        <target>Tutti i negozi</target>
+      </trans-unit>
+
+      <!-- Komunikaty po akcjach w panelu (kontrolery Admin: bloki, edycja, hooki, reguły, ustawienia, narzędzia). -->
+      <trans-unit id="quince.block.msg.invalid_token">
+        <source>Invalid security token, please reload the page and try again.</source>
+        <target>Token di sicurezza non valido. Ricarica la pagina e riprova.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.unknown_rule_type">
+        <source>Unknown rule type, ignored in the shop.</source>
+        <target>Tipo di regola sconosciuto, il negozio lo ignora.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.block_gone">
+        <source>This block no longer exists.</source>
+        <target>Questo blocco non esiste più.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_permission_add">
+        <source>You do not have permission to add this.</source>
+        <target>Non hai i permessi per aggiungere.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.save_failed">
+        <source>The block could not be saved: %error%</source>
+        <target>Impossibile salvare il blocco: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_hook">
+        <source>The block has no hook yet, so it is not shown anywhere.</source>
+        <target>Il blocco non ha ancora un hook, quindi non compare da nessuna parte.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.saved">
+        <source>Block saved.</source>
+        <target>Blocco salvato.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.preview_link_new">
+        <source>A new preview link is ready. The previous link no longer works.</source>
+        <target>Il nuovo link di anteprima è pronto. Il link precedente non funziona più.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.test_cleared">
+        <source>The test results were cleared. Counting starts again.</source>
+        <target>I risultati del test sono stati azzerati. Il conteggio riparte da capo.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_gone">
+        <source>This version no longer exists.</source>
+        <target>Questa versione non esiste più.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_restore_failed">
+        <source>The version could not be restored: %error%</source>
+        <target>Impossibile ripristinare la versione: %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.version_restored">
+        <source>Version restored.</source>
+        <target>Versione ripristinata.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.end_before_start">
+        <source>The end date is before the start date, so the block will not show.</source>
+        <target>La data di fine è precedente alla data di inizio, quindi il blocco non verrà mostrato.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.select_block">
+        <source>Select at least one block.</source>
+        <target>Seleziona almeno un blocco.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.blocks_updated">
+        <source>Blocks updated.</source>
+        <target>Blocchi aggiornati.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.no_permission_delete">
+        <source>You do not have permission to delete this.</source>
+        <target>Non hai i permessi per eliminare.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.blocks_deleted">
+        <source>Blocks deleted.</source>
+        <target>Blocchi eliminati.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.copy_suffix">
+        <source>(copy)</source>
+        <target>(copia)</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.duplicated">
+        <source>Block duplicated. The copy is switched off until you turn it on.</source>
+        <target>Blocco duplicato. La copia resta disattivata finché non la attivi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.deleted">
+        <source>Block deleted.</source>
+        <target>Blocco eliminato.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_gone">
+        <source>This hook no longer exists.</source>
+        <target>Questo hook non esiste più.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_saved">
+        <source>Hook saved.</source>
+        <target>Hook salvato.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_name_rule">
+        <source>Use letters, digits and underscores only, up to 40 characters.</source>
+        <target>Usa solo lettere, cifre e trattini bassi, al massimo 40 caratteri.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_exists">
+        <source>A hook with this name already exists.</source>
+        <target>Esiste già un hook con questo nome.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_attach_failed">
+        <source>The module could not be attached to this hook.</source>
+        <target>Impossibile collegare il modulo a questo hook.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_created">
+        <source>Hook %name% created. Put {hook h='%name%'} in the theme where the blocks should appear.</source>
+        <target>Hook %name% creato. Inserisci {hook h='%name%'} nel tema nel punto in cui devono comparire i blocchi.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.hook_deleted">
+        <source>Hook deleted. Blocks assigned to it are no longer shown there.</source>
+        <target>Hook eliminato. I blocchi assegnati non vengono più mostrati lì.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_gone">
+        <source>This rule no longer exists.</source>
+        <target>Questa regola non esiste più.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_saved">
+        <source>Rule saved.</source>
+        <target>Regola salvata.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.rule_removed">
+        <source>Rule removed.</source>
+        <target>Regola rimossa.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.unknown_list">
+        <source>Unknown list.</source>
+        <target>Elenco sconosciuto.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.settings_saved">
+        <source>Settings saved.</source>
+        <target>Impostazioni salvate.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_choose_file">
+        <source>Choose a JSON file exported from Quince Block.</source>
+        <target>Scegli un file JSON esportato da Quince Block.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_too_large">
+        <source>The file is larger than 10 MB.</source>
+        <target>Il file supera i 10 MB.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_invalid_json">
+        <source>The file is not valid JSON.</source>
+        <target>Il file non è un JSON valido.</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_nothing">
+        <source>Nothing was imported. %error%</source>
+        <target>Non è stato importato nulla. %error%</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_count">
+        <source>Imported blocks: %count%.</source>
+        <target>Blocchi importati (%count%).</target>
+      </trans-unit>
+      <trans-unit id="quince.block.msg.import_skipped_shops">
+        <source>Shops missing in this installation were skipped: %ids%.</source>
+        <target>Sono stati saltati i negozi assenti in questa installazione: %ids%.</target>
+      </trans-unit>
+
+      <!-- Opis reguły na liście reguł bloku i w testerze (src/Ui/RuleSummary.php, etykiety zastępcze pól). -->
+      <trans-unit id="quince.block.rule_label.group">
+        <source>Customer groups</source>
+        <target>Gruppi di clienti</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_label.children">
+        <source>Include subcategories</source>
+        <target>Con le sottocategorie</target>
+      </trans-unit>
+      <trans-unit id="quince.block.rule_label.contains">
+        <source>Address contains</source>
+        <target>L'indirizzo contiene</target>
+      </trans-unit>
+
     </body>
   </file>
 </xliff>
